@@ -28,7 +28,7 @@ jobs:
           cd $HOME/android-sdk/cmdline-tools
           curl -sL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o cmdline-tools.zip
           unzip -q cmdline-tools.zip
-          mv cmdline-tools latest
+          mv cmdline-tools/cmdline-tools latest
           rm cmdline-tools.zip
         env:
           ANDROID_SDK_ROOT: $HOME/android-sdk
