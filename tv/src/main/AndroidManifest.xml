@@ -27,11 +27,12 @@
         android:required="false" />
 
     <application
+        android:name=".EntenCenterTvApp"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:label="EntenCenter TV"
-        android:theme="@android:style/Theme.Leanback"
+        android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
 
         <activity

@@ -70,7 +70,6 @@
     <string name="player_sleep_timer_90">90 Minuten</string>
     <string name="player_sleep_timer_120">120 Minuten</string>
     <string name="player_sleep_timer_custom">Benutzerdefiniert</string>
-    <string name="player_sleep_timer_smart_home">Smart-Home-Lichter ausschalten</string>
     <string name="player_sleep_timer_active">Einschlaf-Timer aktiv</string>
     <string name="player_sleep_timer_remaining">Verbleibende Zeit: %1$d Minuten</string>
 
@@ -106,7 +105,6 @@
     <string name="player_crossfade_duration">Crossfade-Dauer</string>
     <string name="player_lyrics">Songtexte</string>
     <string name="player_lyrics_none">Keine Songtexte verfügbar</string>
-    <string name="player_lyrics_loading">Songtexte werden geladen…</string>
 
     <!-- Chapters & Bookmarks -->
     <string name="player_chapters">Kapitel</string>

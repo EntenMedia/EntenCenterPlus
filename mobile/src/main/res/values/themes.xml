@@ -1,10 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!--
-      Mobile-Theme (hell) basierend auf dem Core-Design-System.
-      Wird von der Mobile-App (Handy/Tablet) verwendet.
-    -->
-    <style name="Theme.EntenCenter.Mobile" parent="Theme.EntenCenter.Core">
-        <item name="android:windowLightStatusBar">true</item>
-    </style>
+    <style name="Theme.EntenCenter.Mobile" parent="Theme.EntenCenter.Core" />
 </resources>

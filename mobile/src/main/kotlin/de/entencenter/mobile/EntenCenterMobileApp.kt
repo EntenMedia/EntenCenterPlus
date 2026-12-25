@@ -1,11 +1,10 @@
 package de.entencenter.mobile
 
 import android.app.Application
-import dagger.hilt.android.HiltAndroidApp
+import de.entencenter.core.data.repository.EntenCenterRepository
 
-@HiltAndroidApp
 class EntenCenterMobileApp : Application() {
-    override fun onCreate() {
-        super.onCreate()
+    val repository: EntenCenterRepository by lazy {
+        EntenCenterRepository()
     }
 }

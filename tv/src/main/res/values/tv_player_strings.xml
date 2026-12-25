@@ -106,7 +106,6 @@
     <string name="live_tv_zattoo_limit_unlimited">Unbegrenzt auf diesem Gerät</string>
 
     <!-- TV-spezifische Bedienung -->
-    <string name="tv_dpad_hint">Fernbedienung: Hoch/Runter/Links/Rechts und OK</string>
     <string name="tv_focus_visible">Fokus sichtbar</string>
     <string name="tv_overscan_safe">Sicherheitsrand aktiv</string>
     <string name="tv_remote_control">Fernbedienung</string>

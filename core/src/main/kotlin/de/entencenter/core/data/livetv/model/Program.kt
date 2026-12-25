@@ -32,7 +32,7 @@ data class Program(
     fun progressAt(nowMs: Long): Int {
         return if (durationMs <= 0) 0 else {
             val elapsed = nowMs - startTimeMs
-            (elapsed * 100 / durationMs).coerceIn(0, 100)
+            (elapsed * 100 / durationMs).toInt().coerceIn(0, 100)
         }
     }
 

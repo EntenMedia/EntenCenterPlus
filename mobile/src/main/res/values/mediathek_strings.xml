@@ -22,9 +22,6 @@
     <string name="screen_genre_filter">Genre-Filter</string>
 
     <!-- Suche -->
-    <string name="search_hint">Titel, Genre, Schauspieler oder Künstler suchen…</string>
-    <string name="search_results">Suchergebnisse</string>
-    <string name="search_no_results">Keine Ergebnisse gefunden</string>
     <string name="search_searching">Suche läuft…</string>
 
     <!-- Filter und Sortierung -->
@@ -117,5 +114,4 @@
 
     <!-- Navigation -->
     <string name="nav_back">Zurück</string>
-    <string name="nav_home">Start</string>
 </resources>
