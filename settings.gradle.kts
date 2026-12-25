@@ -17,5 +17,5 @@ dependencyResolutionManagement {
 rootProject.name = "EntenCenterPlus"
 
 include(":core")
-include(":mobile")
+include(":app")
 include(":tv")
