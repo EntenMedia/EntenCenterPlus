@@ -52,7 +52,8 @@ android {
 
     packaging {
         resources {
-            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+            exclude("/META-INF/AL2.0")
+            exclude("/META-INF/LGPL2.1")
         }
     }
 }
@@ -68,8 +69,8 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.activity)
 
-    implementation("androidx.tv:tv-material:1.0.0")
-    implementation("androidx.leanback:leanback:1.0.0")
+    implementation("androidx.tv:tv-material:1.0.0-alpha08")
+    implementation("androidx.leanback:leanback:1.1.0")
     implementation("androidx.leanback:leanback-preference:1.0.0")
 
     implementation(libs.bundles.media3.player)
