@@ -69,7 +69,6 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.activity)
 
-    implementation("androidx.tv:tv-material:1.0.0-alpha08")
     implementation("androidx.leanback:leanback:1.1.0")
     implementation("androidx.leanback:leanback-preference:1.0.0")
 
@@ -90,7 +89,7 @@ dependencies {
 
     kapt(libs.hilt.compiler)
 
-    debugImplementation("androidx.compose.ui:ui-tooling:1.5.4")
+    debugImplementation(libs.compose.ui.tooling)
     implementation(libs.compose.ui.tooling.preview)
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.0")

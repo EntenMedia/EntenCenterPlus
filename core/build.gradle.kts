@@ -3,7 +3,6 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.kapt)
-    alias(libs.plugins.hilt.android)
 }
 
 android {
@@ -45,9 +44,6 @@ android {
 dependencies {
     implementation(libs.bundles.core)
     implementation(libs.material)
-
-    implementation(libs.hilt.android)
-    kapt(libs.hilt.compiler)
 
     implementation(libs.room.runtime)
     kapt(libs.room.compiler)
