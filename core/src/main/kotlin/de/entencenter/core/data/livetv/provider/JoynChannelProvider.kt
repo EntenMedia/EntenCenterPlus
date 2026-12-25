@@ -52,14 +52,14 @@ class EncryptedSharedPreferencesCredentialStore private constructor(
         @JvmStatic
         fun create(context: Context): EncryptedSharedPreferencesCredentialStore {
             val masterKey = MasterKey.Builder(context)
-                .setKeyScheme(MasterKey.KeyScheme.AES256-GCM)
+                .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
                 .build()
             val preferences = EncryptedSharedPreferences.create(
                 context,
                 "entencenter_joyn_credentials",
                 masterKey,
-                EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256-SIV,
-                EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256-GCM
+                EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+                EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
             )
             return EncryptedSharedPreferencesCredentialStore(preferences)
         }

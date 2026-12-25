@@ -93,7 +93,7 @@ class PlutoTvChannelProvider private constructor(
                 val obj = element.jsonObject
                 val cid = obj["_id"]?.jsonPrimitive?.content
                     ?: obj["id"]?.jsonPrimitive?.content
-                if (cid != channelId) null@mapNotNull else {
+                if (cid != channelId) null else {
                     parseProgramsFromElement(element, channelId)
                 }
             }.flatten()

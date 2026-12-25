@@ -107,9 +107,7 @@
     <string name="metadata_trailer">Offizieller Trailer</string>
 
     <!-- Player -->
-    <string name="player_buffering">Pufferung…</string>
     <string name="player_ready">Bereit zur Wiedergabe</string>
-    <string name="player_drm_error">DRM-Fehler: Dieser Stream kann nicht wiedergegeben werden</string>
     <string name="player_codec_unsupported">Der verwendete Codec wird nicht unterstützt</string>
     <string name="player_live_drm_not_recordable">DRM-geschützte Streams können nicht aufgenommen werden</string>
     <string name="player_intro_skip">Intro überspringen</string>

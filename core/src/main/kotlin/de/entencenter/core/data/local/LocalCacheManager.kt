@@ -164,7 +164,7 @@ class LocalCacheManager private constructor(
                 }
                 if (!tempFile.renameTo(targetFile)) {
                     tempFile.delete()
-                    false@withContext
+                    return@withContext false
                 }
                 val bitmap = decodeScaledBitmap(targetFile.absolutePath)
                 if (bitmap != null) {
