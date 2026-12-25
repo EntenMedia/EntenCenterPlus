@@ -7,11 +7,11 @@ plugins {
 
 android {
     namespace = "de.entencenter.core"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         vectorDrawables {
             useSupportLibrary = true
         }
@@ -51,7 +51,7 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.serialization.json)
 
-    implementation(libs.security.crypto)
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
 
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.common)

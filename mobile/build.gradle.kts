@@ -49,13 +49,6 @@ android {
         compose = true
     }
 
-    packaging {
-        resources {
-            exclude("/META-INF/AL2.0")
-            exclude("/META-INF/LGPL2.1")
-        }
-    }
-
     testOptions {
         unitTests.all {
             useJUnitPlatform()

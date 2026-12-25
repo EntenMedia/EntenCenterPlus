@@ -9,12 +9,12 @@ plugins {
 
 android {
     namespace = "de.entencenter.tv"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "de.entencenter.tv"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -52,8 +52,8 @@ android {
 
     packaging {
         resources {
-            exclude("/META-INF/AL2.0")
-            exclude("/META-INF/LGPL2.1")
+            excludes += "/META-INF/AL2.0"
+            excludes += "/META-INF/LGPL2.1"
         }
     }
 }

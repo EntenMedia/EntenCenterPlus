@@ -28,7 +28,6 @@
         android:required="false" />
 
     <application
-        android:name=".AppApplication"
         android:allowBackup="false"
         android:icon="@android:drawable/ic_launcher"
         android:roundIcon="@android:drawable/ic_launcher"
