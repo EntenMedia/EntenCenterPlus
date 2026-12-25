@@ -1,8 +1,8 @@
 plugins {
-    id("com.android.library") version "8.5.2"
-    id("org.jetbrains.kotlin.android") version "2.0.20"
-    id("org.jetbrains.kotlin.serialization") version "2.0.20"
-    id("org.jetbrains.kotlin.kapt") version "2.0.20"
+    id("com.android.library")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.serialization")
+    id("org.jetbrains.kotlin.kapt")
 }
 
 kotlin {
