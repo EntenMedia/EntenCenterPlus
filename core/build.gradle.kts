@@ -11,11 +11,11 @@ kotlin {
 
 android {
     namespace = "de.entencenter.core"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         vectorDrawables {
             useSupportLibrary = true
         }
