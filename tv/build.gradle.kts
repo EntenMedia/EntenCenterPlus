@@ -68,9 +68,9 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.activity)
 
-    implementation(libs.tv.material)
-    implementation(libs.leanback)
-    implementation(libs.leanback.preference)
+    implementation("androidx.tv:tv-material:1.0.0")
+    implementation("androidx.leanback:leanback:1.0.0")
+    implementation("androidx.leanback:leanback-preference:1.0.0")
 
     implementation(libs.bundles.media3.player)
 
@@ -85,14 +85,14 @@ dependencies {
 
     implementation(libs.material)
 
-    coreLibraryDesugaring(libs.desugarJdkLibs)
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
 
     kapt(libs.hilt.compiler)
 
-    debugImplementation(libs.compose.tooling)
+    debugImplementation("androidx.compose.ui:ui-tooling:1.5.4")
     implementation(libs.compose.ui.tooling.preview)
 
-    testImplementation(libs.junit.jupiter)
+    testImplementation("org.junit.jupiter:junit-jupiter:5.10.0")
     testImplementation(libs.coroutines.test)
     testImplementation(libs.turbine)
     testImplementation(libs.truth)
