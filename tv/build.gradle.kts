@@ -50,6 +50,10 @@ android {
         compose = true
     }
 
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.6.10"
+    }
+
     packaging {
         resources {
             excludes += "/META-INF/AL2.0"
@@ -69,7 +73,15 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.activity)
 
-    implementation(libs.bundles.media3.player)
+    implementation("androidx.media3:media3-exoplayer:1.3.1")
+    implementation("androidx.media3:media3-common:1.3.1")
+    implementation("androidx.media3:media3-datasource:1.3.1")
+    implementation("androidx.media3:media3-ui:1.3.1")
+    implementation("androidx.media3:media3-session:1.3.1")
+    implementation("androidx.media3:media3-exoplayer-drm:1.3.1")
+    implementation("androidx.media3:media3-exoplayer-hls:1.3.1")
+    implementation("androidx.media3:media3-exoplayer-rtsp:1.3.1")
+    implementation("androidx.media3:media3-exoplayer-ima:1.3.1")
 
     implementation(libs.navigation.compose)
     implementation(libs.hilt.navigation.compose)
