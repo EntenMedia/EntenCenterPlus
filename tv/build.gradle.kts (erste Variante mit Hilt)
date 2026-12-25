@@ -1,0 +1,179 @@
+gradle/libs.versions.toml
+[versions]
+agp = "8.2.0"
+kotlin = "1.9.22"
+composeBom = "2023.10.01"
+hilt = "2.50"
+navigation = "2.7.5"
+media3 = "1.3.0"
+room = "2.6.1"
+work = "2.9.0"
+coreLibraryDesugaring = "2.0.4"
+androidxActivity = "1.8.2"
+androidxFragment = "1.6.2"
+lifecycle = "2.7.0"
+okhttp = "4.12.0"
+kotlinxCoroutines = "1.7.3"
+coil = "2.6.0"
+timber = "5.0.1"
+leanback = "1.2.0"
+appcompat = "1.6.1"
+coreKtx = "1.12.0"
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+
+[libraries]
+composeBom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+composeUi = { group = "androidx.compose.ui", name = "ui" }
+composeGraphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+composeFoundation = { group = "androidx.compose.foundation", name = "foundation" }
+composeMaterial = { group = "androidx.compose.material3", name = "material3" }
+composeTooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+composeToolingPreview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+composeActivity = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
+composeFragment = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "androidxFragment" }
+hiltAndroid = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hiltCompiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
+navigationCompose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation" }
+lifecycleRuntimeCompose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }
+lifecycleViewmodelCompose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+media3Exoplayer = { group = "androidx.media3", name = "media3-exoplayer", version.ref = "media3" }
+media3Common = { group = "androidx.media3", name = "media3-common", version.ref = "media3" }
+media3Datasource = { group = "androidx.media3", name = "media3-datasource", version.ref = "media3" }
+media3Ui = { group = "androidx.media3", name = "media3-ui", version.ref = "media3" }
+media3Session = { group = "androidx.media3", name = "media3-session", version.ref = "media3" }
+media3ExoplayerDash = { group = "androidx.media3", name = "media3-exoplayer-dash", version.ref = "media3" }
+media3ExoplayerHls = { group = "androidx.media3", name = "media3-exoplayer-hls", version.ref = "media3" }
+media3ExoplayerFfmpeg = { group = "androidx.media3", name = "media3-exoplayer-ffmpeg", version.ref = "media3" }
+roomRuntime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+roomKtx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+roomCompiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+workRuntimeKtx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "work" }
+workMultiprocess = { group = "androidx.work", name = "work-multiprocess", version.ref = "work" }
+coreKtx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+leanback = { group = "androidx.leanback", name = "leanback", version.ref = "leanback" }
+coreLibraryDesugaring = { group = "com.android.tools", name = "desugar_jdk_libs", version.ref = "coreLibraryDesugaring" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+okhttpLogging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+kotlinxCoroutinesCore = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinxCoroutinesAndroid = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+coilCompose = { group = "io.coil-kt.coil", name = "coil-compose", version.ref = "coil" }
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+junit = { group = "junit", name = "junit", version = "4.13.2" }
+androidxJunit = { group = "androidx.test.ext", name = "junit", version = "1.1.5" }
+espressoCore = { group = "androidx.test.espresso", name = "espresso-core", version = "3.5.1" }
+
+[bundles]
+media3 = ["media3Exoplayer", "media3Common", "media3Datasource", "media3Ui", "media3Session", "media3ExoplayerDash", "media3ExoplayerHls", "media3ExoplayerFfmpeg"]
+compose = ["composeUi", "composeGraphics", "composeFoundation", "composeMaterial", "composeTooling"]
+
+tv/build.gradle.kts
+plugins {
+    alias(libs.plugins.androidApplication)
+    alias(libs.plugins.kotlinAndroid)
+    alias(libs.plugins.hilt)
+}
+
+android {
+    namespace = "de.entencenter.tv"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "de.entencenter.tv"
+        minSdk = 21
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0.0"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    buildFeatures {
+        compose = true
+    }
+
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.8"
+    }
+
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    coreLibraryDesugaring(libs.coreLibraryDesugaring)
+
+    implementation(platform(libs.composeBom))
+    implementation(libs.composeUi)
+    implementation(libs.composeGraphics)
+    implementation(libs.composeFoundation)
+    implementation(libs.composeMaterial)
+    implementation(libs.composeTooling)
+    implementation(libs.composeActivity)
+    implementation(libs.composeFragment)
+    implementation(libs.lifecycleRuntimeCompose)
+    implementation(libs.lifecycleViewmodelCompose)
+    implementation(libs.navigationCompose)
+    implementation(libs.hiltAndroid)
+    annotationProcessor(libs.hiltCompiler)
+
+    implementation(libs.media3Exoplayer)
+    implementation(libs.media3Common)
+    implementation(libs.media3Datasource)
+    implementation(libs.media3Ui)
+    implementation(libs.media3Session)
+    implementation(libs.media3ExoplayerDash)
+    implementation(libs.media3ExoplayerHls)
+    implementation(libs.media3ExoplayerFfmpeg)
+
+    implementation(libs.roomRuntime)
+    implementation(libs.roomKtx)
+    annotationProcessor(libs.roomCompiler)
+
+    implementation(libs.workRuntimeKtx)
+    implementation(libs.workMultiprocess)
+
+    implementation(libs.coreKtx)
+    implementation(libs.appcompat)
+    implementation(libs.leanback)
+
+    implementation(libs.okhttp)
+    implementation(libs.okhttpLogging)
+    implementation(libs.kotlinxCoroutinesCore)
+    implementation(libs.kotlinxCoroutinesAndroid)
+    implementation(libs.coilCompose)
+    implementation(libs.timber)
+
+    implementation(project(":core"))
+
+    debugImplementation(libs.composeToolingPreview)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.androidxJunit)
+    androidTestImplementation(libs.espressoCore)
+}

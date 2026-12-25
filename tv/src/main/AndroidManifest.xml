@@ -31,7 +31,7 @@
         android:icon="@android:drawable/ic_launcher"
         android:roundIcon="@android:drawable/ic_launcher"
         android:label="EntenCenter TV"
-        android:theme="@android:style/Theme.Leanback"
+        android:theme="@style/Theme.EntenCenter"
         android:supportsRtl="true">
 
         <activity

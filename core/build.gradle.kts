@@ -1,8 +1,8 @@
 plugins {
-    alias(libs.plugins.android.library)
-    alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.serialization)
-    alias(libs.plugins.kapt)
+    id("com.android.library") version "8.5.2"
+    id("org.jetbrains.kotlin.android") version "2.0.20"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.0.20"
+    id("org.jetbrains.kotlin.kapt") version "2.0.20"
 }
 
 kotlin {
@@ -42,24 +42,24 @@ android {
 }
 
 dependencies {
-    implementation(libs.bundles.core)
-    implementation(libs.material)
+    implementation("com.google.android.material:material:1.11.0")
 
-    implementation(libs.room.runtime)
-    kapt(libs.room.compiler)
+    implementation("androidx.room:room-runtime:2.6.1")
+    kapt("androidx.room:room-compiler:2.6.1")
 
-    implementation(libs.kotlinx.coroutines.android)
-    implementation(libs.kotlinx.serialization.json)
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
 
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
 
-    implementation(libs.media3.exoplayer)
-    implementation(libs.media3.common)
-    implementation(libs.media3.datasource)
+    implementation("androidx.media3:media3-common:1.3.1")
+    implementation("androidx.media3:media3-datasource:1.3.1")
+    implementation("androidx.media3:media3-exoplayer:1.3.1")
+    implementation("androidx.media3:media3-exoplayer-ffmpeg:1.3.1")
 
-    implementation(libs.ktor.client.core)
-    implementation(libs.ktor.client.okhttp)
-    implementation(libs.ktor.serialization.kotlinx.serialization)
+    implementation("io.ktor:ktor-client-core:2.3.12")
+    implementation("io.ktor:ktor-client-okhttp:2.3.12")
+    implementation("io.ktor:ktor-serialization-kotlinx-serialization:2.3.12")
 
-    implementation(libs.smbj)
+    implementation("com.hierynomus:smbj:0.11.0")
 }
