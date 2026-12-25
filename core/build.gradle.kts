@@ -5,6 +5,10 @@ plugins {
     alias(libs.plugins.kapt)
 }
 
+kotlin {
+    jvmToolchain(17)
+}
+
 android {
     namespace = "de.entencenter.core"
     compileSdk = 35
@@ -30,10 +34,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8
-    }
-
-    kotlinOptions {
-        jvmTarget = "1.8"
     }
 
     buildFeatures {

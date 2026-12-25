@@ -69,9 +69,6 @@ dependencies {
     implementation(libs.compose.animation)
     implementation(libs.compose.activity)
 
-    implementation("androidx.leanback:leanback:1.1.0")
-    implementation("androidx.leanback:leanback-preference:1.0.0")
-
     implementation(libs.bundles.media3.player)
 
     implementation(libs.navigation.compose)

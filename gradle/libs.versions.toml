@@ -35,16 +35,20 @@ okio = "3.8.0"
 timber = "5.0.1"
 material = "1.12.0"
 turbine = "1.2.0"
+coil = "2.7.0"
+gson = "2.10.1"
+datastore = "1.1.1"
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
-kotlin-plugin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
+kotlin-plugin-parcelize = { id = "org.jetbrains.kotlin.android.parcelize", version.ref = "kotlin" }
 kotlin-plugin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
 hilt-plugin = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 
 [libraries]
 # Android Gradle Plugin & Kotlin
@@ -71,6 +75,7 @@ leanback-preference = { group = "androidx.leanback", name = "leanback-preference
 leanback-paging = { group = "androidx.leanback", name = "leanback-paging", version.ref = "leanback" }
 
 # Media3
+media3-bom = { group = "androidx.media3", name = "media3-bom", version.ref = "media3" }
 media3-common = { group = "androidx.media3", name = "media3-common", version.ref = "media3" }
 media3-exoplayer = { group = "androidx.media3", name = "media3-exoplayer", version.ref = "media3" }
 media3-datasource = { group = "androidx.media3", name = "media3-datasource", version.ref = "media3" }
@@ -144,6 +149,17 @@ timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "tim
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 material-icons-extended = { group = "com.google.android.material", name = "material-icons-extended", version.ref = "material" }
 
+# Coil
+coil-core = { group = "io.coil-kt.coil", name = "coil", version.ref = "coil" }
+coil-compose = { group = "io.coil-kt.coil", name = "coil-compose", version.ref = "coil" }
+
+# Gson
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+
+# Datastore
+datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+datastore-core = { group = "androidx.datastore", name = "datastore-core", version.ref = "datastore" }
+
 # Test libraries
 junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junit" }
 junit-jupiter-api = { group = "org.junit.jupiter", name = "junit-jupiter-api", version.ref = "junit" }
@@ -158,94 +174,4 @@ robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "
 mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
 turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
 truth = { group = "com.google.truth", name = "truth", version.ref = "truth" }
-androidx-test-core = { group = "androidx.test", name = "core", version.ref = "androidxTestCore" }
-androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
-androidx-test-rules = { group = "androidx.test", name = "rules", version.ref = "androidxTestRules" }
-androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxTestExtJunit" }
-
-[bundles]
-media3-player = [
-    "media3-exoplayer",
-    "media3-common",
-    "media3-datasource",
-    "media3-datasource-okhttp",
-    "media3-extractor",
-    "media3-ui",
-    "media3-session",
-]
-
-core-dependencies = [
-    "ktor-client-core",
-    "ktor-client-okhttp",
-    "ktor-client-logging",
-    "ktor-client-content-negotiation",
-    "ktor-serialization-kotlinx-json",
-    "ktor-client-cio",
-    "smbj",
-    "androidx-security-crypto",
-    "coroutines-core",
-    "coroutines-android",
-    "kotlinx-serialization-json",
-    "room-runtime",
-    "room-ktx",
-    "work-runtime-ktx",
-    "hilt-android",
-    "lifecycle-runtime-compose",
-    "lifecycle-viewmodel-compose",
-    "androidx-core-ktx",
-    "okio",
-    "timber",
-    "material",
-]
-
-tv-dependencies = [
-    "tv-material",
-    "leanback",
-    "leanback-preference",
-    "media3-exoplayer",
-    "media3-common",
-    "media3-datasource",
-    "media3-datasource-okhttp",
-    "media3-extractor",
-    "media3-ui",
-    "media3-session",
-    "compose-ui",
-    "compose-ui-graphics",
-    "compose-material3",
-    "compose-foundation",
-    "compose-activity",
-    "navigation-compose",
-    "hilt-navigation-compose",
-]
-
-mobile-dependencies = [
-    "compose-ui",
-    "compose-ui-graphics",
-    "compose-material3",
-    "compose-foundation",
-    "compose-animation",
-    "compose-activity",
-    "navigation-compose",
-    "hilt-navigation-compose",
-    "material",
-]
-
-test-dependencies = [
-    "junit-jupiter",
-    "junit-jupiter-api",
-    "junit-jupiter-params",
-    "junit",
-    "espresso-core",
-    "espresso-contrib",
-    "compose-ui-test",
-    "compose-ui-test-manifest",
-    "robolectric",
-    "mockk",
-    "turbine",
-    "truth",
-    "androidx-test-core",
-    "androidx-test-runner",
-    "androidx-test-rules",
-    "androidx-test-ext-junit",
-    "coroutines-test",
-]
+androidx-test-core = { group = "androidx.test", name
