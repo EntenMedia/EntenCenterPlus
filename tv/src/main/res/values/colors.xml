@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Verweis auf Core-Farben für konsistentes Design-System -->
+    <color name="tv_color_primary">@color/color_primary</color>
+    <color name="tv_color_primary_container">@color/color_primary_container</color>
+    <color name="tv_color_on_primary">@color/color_on_primary</color>
+    <color name="tv_color_primary_variant">@color/color_primary_variant</color>
+
+    <color name="tv_color_secondary">@color/color_secondary</color>
+    <color name="tv_color_secondary_container">@color/color_secondary_container</color>
+    <color name="tv_color_on_secondary">@color/color_on_secondary</color>
+
+    <color name="tv_color_tertiary">@color/color_tertiary</color>
+    <color name="tv_color_tertiary_container">@color/color_tertiary_container</color>
+    <color name="tv_color_on_tertiary">@color/color_on_tertiary</color>
+
+    <!-- TV-Hintergrund: etwas dunkler für bessere Kontraste auf Fernsehern -->
+    <color name="tv_color_background">#0B0F19</color>
+    <color name="tv_color_on_background">#F8FAFC</color>
+
+    <!-- TV-Oberfläche -->
+    <color name="tv_color_surface">#111827</color>
+    <color name="tv_color_surface_container">#1F2937</color>
+    <color name="tv_color_surface_container_high">#374151</color>
+    <color name="tv_color_on_surface">#F8FAFC</color>
+
+    <!-- Fokus- und Selektionsfarben für D-Pad-Bedienung -->
+    <color name="tv_color_focus">#F59E0B</color>
+    <color name="tv_color_focus_container">#FEF3C7</color>
+    <color name="tv_color_on_focus">#000000</color>
+    <color name="tv_color_focus_ripple">#33F59E0B</color>
+
+    <!-- Fehler -->
+    <color name="tv_color_error">@color/color_error</color>
+    <color name="tv_color_error_container">@color/color_error_container</color>
+    <color name="tv_color_on_error">@color/color_on_error</color>
+    <color name="tv_color_on_error_container">@color/color_on_error_container</color>
+
+    <!-- Umrisse und Trenner -->
+    <color name="tv_color_outline">#4B5563</color>
+    <color name="tv_color_outline_variant">#374151</color>
+    <color name="tv_color_divider">#374151</color>
+
+    <!-- Scrim und Invers -->
+    <color name="tv_color_scrim">#80000000</color>
+    <color name="tv_color_inverse_surface">#F8FAFC</color>
+    <color name="tv_color_inverse_on_surface">#0B0F19</color>
+    <color name="tv_color_inverse_primary">#F59E0B</color>
+
+    <!-- EntenCenter spezifisch -->
+    <color name="tv_entencenter_duck_yellow">#F59E0B</color>
+    <color name="tv_entencenter_duck_yellow_dark">#B45309</color>
+    <color name="tv_entencenter_duck_yellow_light">#FEF3C7</color>
+    <color name="tv_entencenter_surface_elevated">#1F2937</color>
+
+    <!-- Text -->
+    <color name="tv_text_primary">#F8FAFC</color>
+    <color name="tv_text_secondary">#CBD5E1</color>
+    <color name="tv_text_tertiary">#94A3B8</color>
+    <color name="tv_text_disabled">#475569</color>
+    <color name="tv_text_inverse">#0B0F19</color>
+    <color name="tv_text_on_primary">#000000</color>
+    <color name="tv_text_on_surface">#F8FAFC</color>
+
+    <!-- Status -->
+    <color name="tv_status_success">#10B981</color>
+    <color name="tv_status_warning">#F59E0B</color>
+    <color name="tv_status_error">#EF4444</color>
+    <color name="tv_status_info">#2563EB</color>
+
+    <!-- Medien / Player -->
+    <color name="tv_player_control_background">#CC000000</color>
+    <color name="tv_player_control_foreground">#FFFFFF</color>
+    <color name="tv_player_progress">#F59E0B</color>
+    <color name="tv_player_progress_background">#33FFFFFF</color>
+    <color name="tv_player_overlay_background">#99000000</color>
+    <color name="tv_player_epg_background">#111827</color>
+    <color name="tv_player_epg_surface">#1F2937</color>
+</resources>

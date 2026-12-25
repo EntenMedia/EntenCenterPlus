@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Mobile-Theme (dunkel) für Handy und Tablet.
+      Verwendet ausschließlich Standard-Android-Attribute, sodass keine
+      Material-Components-Abhängigkeit erforderlich ist. Dunkle Farben sind
+      direkt als Werte hinterlegt, da keine separate values-night/colors.xml
+      im Projekt existiert.
+    -->
+    <style name="Theme.EntenCenter.Mobile" parent="Theme.EntenCenter.Core">
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

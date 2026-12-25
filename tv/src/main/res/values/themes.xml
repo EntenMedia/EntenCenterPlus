@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      TV-Theme (hell) für Android TV / Google TV.
+      Basiert auf dem Core-Design-System und optimiert für Großbildschirme
+      sowie D-Pad-Bedienung.
+    -->
+    <style name="Theme.EntenCenter.Tv" parent="Theme.EntenCenter.Core">
+        <!-- Fenster -->
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- TV-spezifische Komponenten-Anpassungen -->
+        <item name="materialButtonStyle">@style/Widget.EntenCenter.TV.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.EntenCenter.TV.Card</item>
+    </style>
+
+    <!-- Komponenten -->
+    <style name="Widget.EntenCenter.TV.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+    </style>
+
+    <style name="Widget.EntenCenter.TV.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+    </style>
+
+    <style name="Widget.EntenCenter.TV.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cornerRadius">12dp</item>
+        <item name="cardBackgroundColor">#1E1E1E</item>
+    </style>
+</resources>

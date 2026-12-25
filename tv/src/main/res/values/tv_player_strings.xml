@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Player Grundsteuerung -->
+    <string name="player_play">Wiedergabe starten</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_stop">Stop</string>
+    <string name="player_replay">Wiederholen</string>
+    <string name="player_previous">Vorheriger Titel</string>
+    <string name="player_next">Nächster Titel</string>
+    <string name="player_skip_intro">Intro überspringen</string>
+    <string name="player_next_episode">Nächste Folge</string>
+    <string name="player_live">Live</string>
+
+    <!-- Fortschritt und Zeit -->
+    <string name="player_buffering">Pufferung…</string>
+    <string name="player_loading">Wird geladen…</string>
+    <string name="player_position_unknown">--:--</string>
+    <string name="player_duration_unknown">--:--</string>
+    <string name="player_remaining_time">Verbleibend: %1$s</string>
+    <string name="player_elapsed_time">Abgespielt: %1$s</string>
+
+    <!-- Spuren und Untertitel -->
+    <string name="player_audio_track">Tonspur</string>
+    <string name="player_subtitle_track">Untertitel</string>
+    <string name="player_subtitle_off">Aus</string>
+    <string name="player_no_audio_tracks">Keine Tonspuren verfügbar</string>
+    <string name="player_no_subtitle_tracks">Keine Untertitel verfügbar</string>
+    <string name="player_track_default">Standard</string>
+    <string name="player_track_external">Extern</string>
+    <string name="player_track_online">Online</string>
+
+    <!-- Geschwindigkeit und Kapitel -->
+    <string name="player_playback_speed">Wiedergabegeschwindigkeit</string>
+    <string name="player_speed_label">%1$s x</string>
+    <string name="player_chapters">Kapitel</string>
+    <string name="player_bookmarks">Lesezeichen</string>
+    <string name="player_add_bookmark">Lesezeichen setzen</string>
+    <string name="player_jump_to_bookmark">Zum Lesezeichen springen</string>
+    <string name="player_no_chapters">Keine Kapitel vorhanden</string>
+    <string name="player_no_bookmarks">Keine Lesezeichen vorhanden</string>
+
+    <!-- Einschlaf-Timer -->
+    <string name="player_sleep_timer">Einschlaf-Timer</string>
+    <string name="player_sleep_timer_off">Aus</string>
+    <string name="player_sleep_timer_5_min">5 Minuten</string>
+    <string name="player_sleep_timer_10_min">10 Minuten</string>
+    <string name="player_sleep_timer_15_min">15 Minuten</string>
+    <string name="player_sleep_timer_30_min">30 Minuten</string>
+    <string name="player_sleep_timer_60_min">60 Minuten</string>
+    <string name="player_sleep_timer_active">Einschlaf-Timer aktiv: %1$s</string>
+    <string name="player_sleep_timer_smart_home">Smart-Home-Lichter ausschalten</string>
+
+    <!-- Equalizer und Audio -->
+    <string name="player_equalizer">Equalizer</string>
+    <string name="player_equalizer_preset_normal">Normal</string>
+    <string name="player_equalizer_preset_bass">Bass</string>
+    <string name="player_equalizer_preset_treble">Höhen</string>
+    <string name="player_equalizer_preset_vocal">Sprache</string>
+    <string name="player_equalizer_preset_custom">Benutzerdefiniert</string>
+    <string name="player_crossfade">Überblendung</string>
+    <string name="player_replaygain">ReplayGain</string>
+    <string name="player_night_mode">Nachtmodus</string>
+
+    <!-- Video und Bild -->
+    <string name="player_rotate">Drehen</string>
+    <string name="player_rotate_90">90 Grad</string>
+    <string name="player_rotate_180">180 Grad</string>
+    <string name="player_rotate_270">270 Grad</string>
+    <string name="player_screenshot">Screenshot</string>
+    <string name="player_screenshot_saved">Screenshot gespeichert</string>
+    <string name="player_pip">Bild-in-Bild</string>
+    <string name="player_video_enhancement">Bildverbesserung</string>
+    <string name="player_video_enhancement_off">Aus</string>
+    <string name="player_video_enhancement_on">An</string>
+    <string name="player_video_enhancement_unsupported">Auf diesem Gerät nicht verfügbar</string>
+
+    <!-- Fehler und Status -->
+    <string name="player_error">Wiedergabefehler</string>
+    <string name="player_error_unsupported_format">Dieses Format wird nicht unterstützt.</string>
+    <string name="player_error_network">Netzwerkverbindung unterbrochen.</string>
+    <string name="player_error_drm">DRM-Lizenz konnte nicht abgerufen werden.</string>
+    <string name="player_error_file_not_found">Datei nicht gefunden.</string>
+    <string name="player_error_unknown">Ein unbekannter Fehler ist aufgetreten.</string>
+    <string name="player_drm_protected">DRM-geschützter Inhalt</string>
+    <string name="player_not_recordable">Dieser Stream kann nicht aufgenommen werden.</string>
+    <string name="player_retry">Erneut versuchen</string>
+    <string name="player_close">Schließen</string>
+
+    <!-- Live-TV Overlay -->
+    <string name="live_tv_overlay_title">Senderliste und EPG</string>
+    <string name="live_tv_channel_list">Senderliste</string>
+    <string name="live_tv_epg">Programmführer</string>
+    <string name="live_tv_current_program">Läuft gerade</string>
+    <string name="live_tv_next_program">Nächste Sendung</string>
+    <string name="live_tv_end_time">Ende: %1$s</string>
+    <string name="live_tv_duration">Dauer: %1$s</string>
+    <string name="live_tv_hide_channel">Sender ausblenden</string>
+    <string name="live_tv_show_channel">Sender einblenden</string>
+    <string name="live_tv_group">Gruppe</string>
+    <string name="live_tv_sort">Sortieren</string>
+    <string name="live_tv_move_mode">Verschieben-Modus</string>
+    <string name="live_tv_move_hint">Hoch/Runter zum Verschieben, OK zum Ablegen</string>
+    <string name="live_tv_no_channels">Keine Sender verfügbar</string>
+    <string name="live_tv_stream_error">Stream konnte nicht geladen werden.</string>
+    <string name="live_tv_zattoo_limit">Verbleibende Stunden auf dem TV: %1$s</string>
+    <string name="live_tv_zattoo_limit_unlimited">Unbegrenzt auf diesem Gerät</string>
+
+    <!-- TV-spezifische Bedienung -->
+    <string name="tv_dpad_hint">Fernbedienung: Hoch/Runter/Links/Rechts und OK</string>
+    <string name="tv_focus_visible">Fokus sichtbar</string>
+    <string name="tv_overscan_safe">Sicherheitsrand aktiv</string>
+    <string name="tv_remote_control">Fernbedienung</string>
+    <string name="tv_no_touch_required">Alle Funktionen per Fernbedienung bedienbar</string>
+
+    <!-- Dialogtitel -->
+    <string name="dialog_track_selection">Spur auswählen</string>
+    <string name="dialog_chapter_list">Kapitel und Lesezeichen</string>
+    <string name="dialog_sleep_timer">Einschlaf-Timer einstellen</string>
+    <string name="dialog_equalizer">Equalizer einstellen</string>
+    <string name="dialog_playback_speed">Geschwindigkeit wählen</string>
+    <string name="dialog_confirm_stop">Wiedergabe wirklich beenden?</string>
+
+    <!-- Allgemein -->
+    <string name="player_minimize">Minimieren</string>
+    <string name="player_maximize">Maximieren</string>
+    <string name="player_fullscreen">Vollbild</string>
+    <string name="player_exit_fullscreen">Vollbild verlassen</string>
+    <string name="player_info">Informationen</string>
+    <string name="player_settings">Einstellungen</string>
+    <string name="player_help">Hilfe</string>
+</resources>

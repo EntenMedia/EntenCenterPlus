@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App / Module -->
+    <string name="mediathek_title">Mediathek</string>
+    <string name="mediathek_section_title">Mediathek</string>
+
+    <!-- Categories -->
+    <string name="category_movies">Filme</string>
+    <string name="category_series">Serien</string>
+    <string name="category_music">Musik</string>
+    <string name="category_images">Bilder</string>
+    <string name="category_documents">Dokumente</string>
+    <string name="category_other">Sonstiges</string>
+    <string name="category_all">Alle</string>
+
+    <!-- Search -->
+    <string name="search_hint">Suche in der Mediathek…</string>
+    <string name="search_results">Suchergebnisse</string>
+    <string name="search_no_results">Keine Ergebnisse gefunden</string>
+    <string name="search_empty">Gib einen Suchbegriff ein</string>
+    <string name="search_all_categories">Alle Rubriken</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Filter</string>
+    <string name="filter_genre">Genre</string>
+    <string name="filter_initial">Anfangsbuchstabe</string>
+    <string name="filter_all_genres">Alle Genres</string>
+    <string name="filter_all_initials">Alle Buchstaben</string>
+    <string name="filter_sort">Sortierung</string>
+
+    <!-- Sort options -->
+    <string name="sort_title_asc">Titel (A–Z)</string>
+    <string name="sort_title_desc">Titel (Z–A)</string>
+    <string name="sort_date_newest">Erscheinungsdatum (neu zuerst)</string>
+    <string name="sort_date_oldest">Erscheinungsdatum (alt zuerst)</string>
+    <string name="sort_rating">Bewertung</string>
+    <string name="sort_duration">Dauer</string>
+    <string name="sort_added">Hinzugefügt</string>
+
+    <!-- Watchlist -->
+    <string name="watchlist_title">Watchlist</string>
+    <string name="watchlist_empty">Deine Watchlist ist leer</string>
+    <string name="watchlist_add">Zur Watchlist hinzufügen</string>
+    <string name="watchlist_remove">Aus Watchlist entfernen</string>
+    <string name="watchlist_added">Zur Watchlist hinzugefügt</string>
+    <string name="watchlist_removed">Aus der Watchlist entfernt</string>
+    <string name="watchlist_on">Auf der Watchlist</string>
+
+    <!-- Continue watching -->
+    <string name="continue_watching_title">Weiterschauen</string>
+    <string name="continue_watching_empty">Nichts zum Fortsetzen</string>
+    <string name="continue_watching_resume">Fortsetzen</string>
+    <string name="continue_watching_from_position">Ab Position %1$s</string>
+    <string name="continue_watching_progress">%1$d%% gesehen</string>
+
+    <!-- Seen / Unseen -->
+    <string name="mark_seen">Als gesehen markieren</string>
+    <string name="mark_unseen">Als ungesehen markieren</string>
+    <string name="status_seen">Gesehen</string>
+    <string name="status_unseen">Ungesehen</string>
+    <string name="status_watched">Gesehen am %1$s</string>
+
+    <!-- Rating -->
+    <string name="rating_title">Bewertung</string>
+    <string name="rating_my_rating">Meine Bewertung</string>
+    <string name="rating_after_watch">Nach dem Ansehen bewerten</string>
+    <string name="rating_stars">Sternebewertung</string>
+    <string name="rating_no_rating">Noch nicht bewertet</string>
+    <string name="rating_saved">Bewertung gespeichert</string>
+
+    <!-- Hidden titles -->
+    <string name="hidden_title">Ausgeblendete Titel</string>
+    <string name="hidden_empty">Keine ausgeblendeten Titel</string>
+    <string name="hide_title">Titel ausblenden</string>
+    <string name="unhide_title">Titel einblenden</string>
+    <string name="hidden_added">Titel ausgeblendet</string>
+    <string name="hidden_removed">Titel eingeblendet</string>
+
+    <!-- Detail screens -->
+    <string name="detail_title">Details</string>
+    <string name="detail_play">Abspielen</string>
+    <string name="detail_play_trailer">Trailer abspielen</string>
+    <string name="detail_overview">Beschreibung</string>
+    <string name="detail_genres">Genres</string>
+    <string name="detail_studios">Studios</string>
+    <string name="detail_release_date">Erscheinungsdatum</string>
+    <string name="detail_duration">Dauer</string>
+    <string name="detail_fsk">FSK</string>
+    <string name="detail_language">Sprache</string>
+    <string name="detail_subtitles">Untertitel</string>
+    <string name="detail_cast">Besetzung</string>
+    <string name="detail_director">Regie</string>
+    <string name="detail_season">Staffel %1$d</string>
+    <string name="detail_episode">Folge %1$d</string>
+    <string name="detail_no_overview">Keine Beschreibung verfügbar</string>
+    <string name="detail_trailer_unavailable">Kein Trailer verfügbar</string>
+
+    <!-- Media item card -->
+    <string name="card_play">Abspielen</string>
+    <string name="card_add_watchlist">Hinzufügen</string>
+    <string name="card_remove_watchlist">Entfernen</string>
+    <string name="card_details">Details</string>
+
+    <!-- Generic actions -->
+    <string name="action_load">Laden</string>
+    <string name="action_retry">Wiederholen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_edit">Bearbeiten</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_ok">OK</string>
+    <string name="action_yes">Ja</string>
+    <string name="action_no">Nein</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_next">Weiter</string>
+    <string name="action_menu">Menü</string>
+
+    <!-- Errors / status -->
+    <string name="error_loading">Fehler beim Laden</string>
+    <string name="error_connection">Keine Verbindung zum NAS</string>
+    <string name="error_nas_unreachable">NAS nicht erreichbar</string>
+    <string name="error_unknown">Ein unbekannter Fehler ist aufgetreten</string>
+    <string name="status_loading">Wird geladen…</string>
+    <string name="status_refreshing">Wird aktualisiert…</string>
+    <string name="status_no_items">Keine Elemente verfügbar</string>
+
+    <!-- Navigation / Tabs -->
+    <string name="nav_images">Bilder</string>
+    <string name="nav_continue">Weiterschauen</string>
+    <string name="nav_genres">Genres</string>
+
+    <!-- Content descriptions for TV accessibility -->
+    <string name="content_desc_poster">Poster von %1$s</string>
+    <string name="content_desc_backdrop">Hintergrundbild von %1$s</string>
+    <string name="content_desc_watchlist_button">Watchlist-Button für %1$s</string>
+    <string name="content_desc_rating_stars">Bewertungssterne für %1$s</string>
+    <string name="content_desc_play_button">Abspielen von %1$s</string>
+
+    <!-- FSK labels -->
+    <string name="fsk_0">Freigabe ab 0 Jahren</string>
+    <string name="fsk_6">Freigabe ab 6 Jahren</string>
+    <string name="fsk_12">Freigabe ab 12 Jahren</string>
+    <string name="fsk_16">Freigabe ab 16 Jahren</string>
+    <string name="fsk_18">Freigabe ab 18 Jahren</string>
+    <string name="fsk_unknown">Altersfreigabe unbekannt</string>
+
+    <!-- Duration -->
+    <string name="duration_minutes">%1$d Min</string>
+    <string name="duration_hours_minutes">%1$d Std %2$d Min</string>
+
+    <!-- Sync -->
+    <string name="sync_in_progress">Synchronisierung läuft…</string>
+    <string name="sync_completed">Synchronisierung abgeschlossen</string>
+    <string name="sync_failed">Synchronisierung fehlgeschlagen</string>
+</resources>

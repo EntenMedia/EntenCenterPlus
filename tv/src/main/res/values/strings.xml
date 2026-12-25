@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App-Name für TV-Modul -->
+    <string name="app_name">EntenCenter+ TV</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Startseite</string>
+    <string name="nav_movies">Filme</string>
+    <string name="nav_series">Serien</string>
+    <string name="nav_music">Musik</string>
+    <string name="nav_photos">Bilder</string>
+    <string name="nav_documents">Dokumente</string>
+    <string name="nav_live_tv">Live-TV</string>
+    <string name="nav_recordings">Aufnahmen</string>
+    <string name="nav_settings">Einstellungen</string>
+    <string name="nav_profiles">Profile</string>
+    <string name="nav_search">Suchen</string>
+    <string name="nav_favorites">Favoriten</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_continue_watching">Weiterschauen</string>
+
+    <!-- TV-spezifische Bedienung -->
+    <string name="tv_focus">Fokus</string>
+    <string name="tv_dpad_hint">Fernbedienung: Hoch, Runter, Links, Rechts, OK</string>
+    <string name="tv_back">Zurück</string>
+    <string name="tv_menu">Menü</string>
+    <string name="tv_play_pause">Play / Pause</string>
+    <string name="tv_stop">Stopp</string>
+    <string name="tv_next">Nächster Sender</string>
+    <string name="tv_previous">Vorheriger Sender</string>
+    <string name="tv_channel_up">Sender hoch</string>
+    <string name="tv_channel_down">Sender runter</string>
+    <string name="tv_epg_overlay">EPG-Overlay einblenden</string>
+    <string name="tv_channel_list">Senderliste</string>
+    <string name="tv_move_mode">Verschieben-Modus</string>
+    <string name="tv_move_select">Sender auswählen</string>
+    <string name="tv_move_place">Ablegen</string>
+    <string name="tv_overscan">Sicherheitsrand (Overscan)</string>
+    <string name="tv_leanback">Leanback-Launcher-Eintrag</string>
+
+    <!-- Live-TV TV-spezifisch -->
+    <string name="livetv_tv_no_signal">Kein Signal</string>
+    <string name="livetv_tv_switching">Sender wechseln…</string>
+    <string name="livetv_tv_epg_just_now">Gerade läuft</string>
+    <string name="livetv_tv_epg_until">bis</string>
+    <string name="livetv_tv_epg_next">Nächste Sendung</string>
+    <string name="livetv_tv_hidden_channels">Ausgeblendete Sender</string>
+    <string name="livetv_tv_show_all">Alle Sender anzeigen</string>
+    <string name="livetv_tv_group_all">Alle Gruppen</string>
+    <string name="livetv_tv_sort_name">Nach Name sortieren</string>
+    <string name="livetv_tv_sort_number">Nach Nummer sortieren</string>
+
+    <!-- Player TV-spezifisch -->
+    <string name="player_tv_pip_hint">Bild-in-Bild über Home-Taste</string>
+    <string name="player_tv_sleep_timer">Einschlaf-Timer aktiv</string>
+    <string name="player_tv_night_mode">Nachtmodus aktiv</string>
+    <string name="player_tv_intro_skip">Intro überspringen (OK)</string>
+    <string name="player_tv_next_episode">Nächste Folge automatisch</string>
+
+    <!-- Einstellungen TV-spezifisch -->
+    <string name="settings_tv_title">TV-Einstellungen</string>
+    <string name="settings_tv_remote">Fernbedienung</string>
+    <string name="settings_tv_display">Bildschirm</string>
+    <string name="settings_tv_audio">Audio</string>
+    <string name="settings_tv_buffer">Puffergröße</string>
+    <string name="settings_tv_hardware">Hardware-Decoding</string>
+    <string name="settings_tv_performance">Leistungsmodus</string>
+    <string name="settings_tv_performance_auto">Automatisch</string>
+    <string name="settings_tv_performance_low">Sparsam</string>
+    <string name="settings_tv_performance_high">Hoch</string>
+    <string name="settings_tv_upscaling_warning">Upscaling kann auf diesem TV-Gerät ruckeln.</string>
+
+    <!-- NAS / Verbindung TV-spezifisch -->
+    <string name="nas_tv_wake_on_lan">PC / NAS aufwecken</string>
+    <string name="nas_tv_remote_network">Sie sind nicht im Heimnetzwerk</string>
+    <string name="nas_tv_buffer_adjusted">Puffer für langsame Verbindung angepasst</string>
+
+    <!-- Fehler TV-spezifisch -->
+    <string name="error_tv_no_remote">Keine Fernbedienung erkannt</string>
+    <string name="error_tv_not_tv_device">Dieses Gerät ist kein Android TV</string>
+    <string name="error_tv_hardware_decoder">Kein Hardware-Decoder verfügbar</string>
+
+    <!-- Aktionen -->
+    <string name="action_tv_watch_now">Jetzt ansehen</string>
+    <string name="action_tv_record">Aufnehmen</string>
+    <string name="action_tv_add_favorite">Zu Favoriten hinzufügen</string>
+    <string name="action_tv_hide">Ausblenden</string>
+    <string name="action_tv_show">Einblenden</string>
+    <string name="action_tv_details">Details</string>
+    <string name="action_tv_trailer">Trailer</string>
+
+    <!-- Profile / FSK -->
+    <string name="profile_tv_pin_required">PIN für dieses Profil erforderlich</string>
+    <string name="profile_tv_fsk_blocked">Inhalt nicht freigegeben (FSK)</string>
+
+    <!-- Willkommen / Onboarding -->
+    <string name="welcome_tv_title">Willkommen bei EntenCenter+ TV</string>
+    <string name="welcome_tv_subtitle">Ihr persönliches Mediacenter für Android TV</string>
+    <string name="welcome_tv_setup_nas">NAS einrichten</string>
+    <string name="welcome_tv_setup_profile">Profil erstellen</string>
+
+    <!-- Leere Zustände -->
+    <string name="empty_tv_library">Keine Medien gefunden</string>
+    <string name="empty_tv_live_tv">Keine Sender verfügbar</string>
+    <string name="empty_tv_recordings">Keine Aufnahmen vorhanden</string>
+
+    <!-- Netzwerkdiagnose -->
+    <string name="network_tv_testing">Verbindung wird getestet…</string>
+    <string name="network_tv_result_ok">Verbindung stabil</string>
+    <string name="network_tv_result_slow">Verbindung langsam</string>
+    <string name="network_tv_result_fail">Keine Verbindung zum NAS</string>
+</resources>

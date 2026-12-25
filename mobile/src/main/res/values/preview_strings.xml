@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bildgalerie -->
+    <string name="preview_gallery_title">Bildergalerie</string>
+    <string name="preview_no_images">Keine Bilder gefunden</string>
+    <string name="preview_loading_images">Bilder werden geladen…</string>
+    <string name="preview_error_loading_images">Fehler beim Laden der Bilder</string>
+    <string name="preview_image_details">Bilddetails</string>
+    <string name="preview_image_size">Größe: %1$s</string>
+    <string name="preview_image_dimensions">%1$d × %2$d Pixel</string>
+    <string name="preview_image_taken">Aufgenommen am: %1$s</string>
+    <string name="preview_image_folder">Ordner: %1$s</string>
+    <string name="preview_image_unknown_name">Ohne Name</string>
+    <string name="preview_image_date_unknown">Datum unbekannt</string>
+
+    <!-- Dokumentvorschau -->
+    <string name="preview_document_title">Dokumentvorschau</string>
+    <string name="preview_no_documents">Keine Dokumente gefunden</string>
+    <string name="preview_loading_documents">Dokumente werden geladen…</string>
+    <string name="preview_error_loading_documents">Fehler beim Laden der Dokumente</string>
+    <string name="preview_document_pages">Seiten: %1$d</string>
+    <string name="preview_document_page">Seite %1$d von %2$d</string>
+    <string name="preview_document_mime">Typ: %1$s</string>
+    <string name="preview_document_size">Größe: %1$s</string>
+    <string name="preview_document_modified">Geändert am: %1$s</string>
+    <string name="preview_doc_pdf">PDF-Dokument</string>
+    <string name="preview_doc_word">Word-Dokument</string>
+    <string name="preview_doc_excel">Excel-Tabelle</string>
+    <string name="preview_doc_powerpoint">PowerPoint-Präsentation</string>
+    <string name="preview_doc_text">Textdokument</string>
+    <string name="preview_doc_unknown">Unbekanntes Dokument</string>
+
+    <!-- Diashow -->
+    <string name="preview_slideshow_title">Diashow</string>
+    <string name="preview_slideshow_start">Diashow starten</string>
+    <string name="preview_slideshow_stop">Diashow stoppen</string>
+    <string name="preview_slideshow_pause">Pause</string>
+    <string name="preview_slideshow_resume">Fortsetzen</string>
+    <string name="preview_slideshow_next">Nächstes Bild</string>
+    <string name="preview_slideshow_previous">Vorheriges Bild</string>
+    <string name="preview_slideshow_interval">Bildintervall</string>
+    <string name="preview_slideshow_interval_summary">Zeit pro Bild in Sekunden</string>
+    <string name="preview_slideshow_transition">Übergangseffekt</string>
+    <string name="preview_slideshow_repeat">Wiederholen</string>
+    <string name="preview_slideshow_shuffle">Zufallswiedergabe</string>
+    <string name="preview_slideshow_settings">Diashow-Einstellungen</string>
+    <string name="preview_slideshow_effect_none">Keiner</string>
+    <string name="preview_slideshow_effect_fade">Überblenden</string>
+    <string name="preview_slideshow_effect_slide">Schieben</string>
+
+    <!-- Aktionen -->
+    <string name="preview_action_open">Öffnen</string>
+    <string name="preview_action_download">Herunterladen</string>
+    <string name="preview_action_share">Teilen</string>
+    <string name="preview_action_delete">Löschen</string>
+    <string name="preview_action_set_wallpaper">Als Hintergrundbild</string>
+    <string name="preview_action_rotate_left">Nach links drehen</string>
+    <string name="preview_action_rotate_right">Nach rechts drehen</string>
+    <string name="preview_action_zoom_in">Vergrößern</string>
+    <string name="preview_action_zoom_out">Verkleinern</string>
+    <string name="preview_action_fit_screen">An Bildschirm anpassen</string>
+
+    <!-- Galerie-Ordner -->
+    <string name="preview_folder_loading">Ordner wird geladen…</string>
+    <string name="preview_folder_empty">Dieser Ordner ist leer</string>
+    <string name="preview_folder_back">Zurück</string>
+
+    <!-- Fehler -->
+    <string name="preview_error_unsupported_format">Nicht unterstütztes Dateiformat</string>
+    <string name="preview_error_file_not_found">Datei nicht gefunden</string>
+    <string name="preview_error_network">Netzwerkfehler</string>
+    <string name="preview_error_permission">Keine Berechtigung für den Zugriff auf die Datei</string>
+    <string name="preview_error_generic">Ein unerwarteter Fehler ist aufgetreten</string>
+</resources>

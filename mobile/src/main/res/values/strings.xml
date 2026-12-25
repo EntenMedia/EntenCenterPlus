@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">EntenCenter+</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_mediathek">Mediathek</string>
+    <string name="nav_livetv">Live-TV</string>
+    <string name="nav_aufnahmen">Aufnahmen</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_einstellungen">Einstellungen</string>
+    <string name="nav_suche">Suche</string>
+    <string name="nav_weiterschauen">Weiterschauen</string>
+    <string name="nav_favoriten">Favoriten</string>
+    <string name="nav_watchlist">Watchlist</string>
+
+    <!-- Mobile / Tablet Layout -->
+    <string name="layout_compact">Kompaktansicht</string>
+    <string name="layout_expanded">Erweiterte Ansicht</string>
+    <string name="layout_list">Liste</string>
+    <string name="layout_grid">Raster</string>
+    <string name="layout_two_pane">Zwei-Spalten-Ansicht</string>
+    <string name="drag_drop_hint">Zum Verschieben lange drücken und ziehen</string>
+    <string name="touch_hint">Tippen Sie auf ein Element, um es zu öffnen</string>
+
+    <!-- Profile -->
+    <string name="profile_select">Profil auswählen</string>
+    <string name="profile_create">Neues Profil erstellen</string>
+    <string name="profile_edit">Profil bearbeiten</string>
+    <string name="profile_switch">Profil wechseln</string>
+    <string name="profile_fsk_hint">Altersfreigabe für dieses Profil festlegen</string>
+
+    <!-- Suche -->
+    <string name="search_hint">Filme, Serien, Musik und mehr suchen…</string>
+    <string name="search_results">Suchergebnisse</string>
+    <string name="search_no_results">Keine Ergebnisse gefunden</string>
+    <string name="search_recent">Letzte Suchen</string>
+    <string name="search_clear">Verlauf löschen</string>
+
+    <!-- Mediathek -->
+    <string name="mediathek_filme">Filme</string>
+    <string name="mediathek_serien">Serien</string>
+    <string name="mediathek_musik">Musik</string>
+    <string name="mediathek_bilder">Bilder</string>
+    <string name="mediathek_dokumente">Dokumente</string>
+    <string name="mediathek_sonstiges">Sonstiges</string>
+    <string name="mediathek_genre">Genre</string>
+    <string name="mediathek_sortierung">Sortierung</string>
+    <string name="mediathek_mehrfachauswahl">Mehrfachauswahl</string>
+    <string name="mediathek_ausgeblendet">Ausgeblendete Titel anzeigen</string>
+
+    <!-- Watchlist & Favoriten -->
+    <string name="watchlist_hinzufuegen">Zur Watchlist hinzufügen</string>
+    <string name="watchlist_entfernen">Von Watchlist entfernen</string>
+    <string name="favorit_hinzufuegen">Als Favorit markieren</string>
+    <string name="favorit_entfernen">Favorit aufheben</string>
+    <string name="bewertung_abgeben">Bewertung abgeben (nach dem Ansehen)</string>
+
+    <!-- Player Mobile -->
+    <string name="player_pip_aktiv">Bild-in-Bild aktiv</string>
+    <string name="player_sleep_timer_smart_home">Smart-Home-Lichter steuern</string>
+    <string name="player_lyrics_loading">Songtexte werden geladen…</string>
+    <string name="player_endless_mix">Endlos-Mix starten</string>
+
+    <!-- Offline & Cache -->
+    <string name="offline_modus">Offline-Modus</string>
+    <string name="offline_verfuegbar">Für Offline verfügbar</string>
+    <string name="cache_leeren">Zwischenspeicher leeren</string>
+    <string name="cache_groesse">Größe des Zwischenspeichers</string>
+    <string name="sync_auto">Automatische Synchronisation</string>
+
+    <!-- Einstellungen Mobile -->
+    <string name="einstellungen_anzeige">Anzeige</string>
+    <string name="einstellungen_datensparmodus">Datensparmodus</string>
+    <string name="einstellungen_puffer">Puffergröße anpassen</string>
+    <string name="einstellungen_nachtmodus">Nachtmodus</string>
+    <string name="einstellungen_equalizer">Equalizer</string>
+    <string name="einstellungen_crossfade">Crossfade</string>
+    <string name="einstellungen_replaygain">ReplayGain</string>
+
+    <!-- Netzwerk -->
+    <string name="netzwerk_heim">Heimnetzwerk</string>
+    <string name="netzwerk_fremd">Fremdes Netzwerk</string>
+    <string name="netzwerk_puffer_angepasst">Puffer an Netzwerk angepasst</string>
+
+    <!-- Benachrichtigungen -->
+    <string name="benachrichtigung_glocke">Glocke</string>
+    <string name="benachrichtigung_serien">Serien- und Filmstarts</string>
+    <string name="benachrichtigung_nas">Neue NAS-Inhalte</string>
+    <string name="benachrichtigung_admin">Admin-Nachrichten</string>
+
+    <!-- Fehler & Status (mobile spezifisch) -->
+    <string name="status_keine_verbindung">Keine Verbindung zum NAS</string>
+    <string name="status_profil_geladen">Profil geladen</string>
+    <string name="action_verbinden">Verbinden</string>
+    <string name="action_trennen">Trennen</string>
+
+    <!-- Live-TV Mobile -->
+    <string name="livetv_epg_blenden">EPG einblenden</string>
+    <string name="livetv_sender_liste">Senderliste</string>
+    <string name="livetv_sender_raster">Senderraster</string>
+    <string name="livetv_sortieren">Sender sortieren</string>
+    <string name="livetv_m3u_hinzufuegen">M3U-Playlist hinzufügen</string>
+    <string name="livetv_qr_code">Per QR-Code hinzufügen</string>
+    <string name="livetv_qr_hint">Scannen Sie den QR-Code, um eine Playlist vom Handy hinzuzufügen</string>
+
+    <!-- Aufnahme Mobile -->
+    <string name="recording_quota_info">Speicherkontingent: %1$s von %2$s verwendet</string>
+    <string name="recording_retention">Aufbewahrungsdauer</string>
+    <string name="recording_quality">Aufnahmequalität</string>
+
+    <!-- Allgemeine Aktionen -->
+    <string name="action_teilen">Teilen</string>
+    <string name="action_herunterladen">Herunterladen</string>
+    <string name="action_abspielen">Abspielen</string>
+    <string name="action_pausieren">Pausieren</string>
+    <string name="action_stoppen">Stoppen</string>
+    <string name="action_vor">Vor</string>
+    <string name="action_zurueck">Zurück</string>
+    <string name="action_ueberspringen">Überspringen</string>
+
+    <!-- Willkommen / Onboarding -->
+    <string name="willkommen_titel">Willkommen bei EntenCenter+</string>
+    <string name="willkommen_text">Ihr persönliches NAS-Mediacenter für Filme, Serien, Musik, Bilder und Live-TV.</string>
+    <string name="onboarding_nas_verbinden">NAS verbinden</string>
+    <string name="onboarding_profil_erstellen">Profil erstellen</string>
+    <string name="onboarding_fertig">Fertigstellen</string>
+
+    <!-- Diagnose -->
+    <string name="diagnose_titel">Netzwerkdiagnose</string>
+    <string name="diagnose_starten">Diagnose starten</string>
+    <string name="diagnose_ergebnis">Ergebnis</string>
+    <string name="diagnose_ok">Alle Verbindungen in Ordnung</string>
+    <string name="diagnose_fehler">Fehler erkannt</string>
+</resources>

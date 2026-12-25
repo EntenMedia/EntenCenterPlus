@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EntenCenter</string>
+    <string name="search_hint">Suchen…</string>
+    <string name="search_results">Suchergebnisse</string>
+    <string name="search_no_results">Keine Ergebnisse gefunden</string>
+    <string name="nav_mediathek">Mediathek</string>
+    <string name="nav_live_tv">Live-TV</string>
+    <string name="nav_bibliothek">Bibliothek</string>
+    <string name="nav_einstellungen">Einstellungen</string>
+    <string name="nas_verbinden">NAS verbinden</string>
+    <string name="nas_smb">SMB 2/3</string>
+    <string name="nas_webdav">WebDAV</string>
+    <string name="nas_ftp">FTP / FTPS</string>
+    <string name="nas_sftp">SFTP</string>
+    <string name="nas_nfs">NFS</string>
+    <string name="nas_upnp">UPnP / DLNA</string>
+    <string name="einstellungen">Einstellungen</string>
+    <string name="profile">Profile</string>
+    <string name="fsk_0">FSK 0</string>
+    <string name="fsk_6">FSK 6</string>
+    <string name="fsk_12">FSK 12</string>
+    <string name="fsk_16">FSK 16</string>
+    <string name="fsk_18">FSK 18</string>
+    <string name="sprache_deutsch">Deutsch (DE)</string>
+    <string name="filter_genre">Genre</string>
+    <string name="filter_buchstabe">Buchstabe</string>
+    <string name="filter_sortieren">Sortieren</string>
+    <string name="watchlist">Watchlist</string>
+    <string name="favoriten">Favoriten</string>
+    <string name="warteschlange">Warteschlange</string>
+    <string name="weitersehen">Weitersehen</string>
+    <string name="gesehen">Gesehen</string>
+    <string name="ungesehen">Ungesehen</string>
+    <string name="ausblenden">Ausblenden</string>
+    <string name="bewertung">Bewertung</string>
+</resources>
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mediathek_titel">Mediathek</string>
+    <string name="mediathek_rubrik_filme">Filme</string>
+    <string name="mediathek_rubrik_serien">Serien</string>
+    <string name="mediathek_rubrik_musik">Musik</string>
+    <string name="mediathek_rubrik_bilder">Bilder</string>
+    <string name="mediathek_rubrik_dokumente">Dokumente</string>
+    <string name="mediathek_genre">Genre</string>
+    <string name="mediathek_sortieren">Sortieren</string>
+    <string name="mediathek_watchlist_hinzufuegen">Zur Watchlist hinzufügen</string>
+    <string name="mediathek_watchlist_entfernen">Aus Watchlist entfernen</string>
+    <string name="mediathek_favorit">Favorit</string>
+    <string name="mediathek_als_gesehen_markieren">Als gesehen markieren</string>
+    <string name="mediathek_als_ungesehen_markieren">Als ungesehen markieren</string>
+    <string name="mediathek_ausblenden">Titel ausblenden</string>
+    <string name="mediathek_bewertung_abgeben">Sternebewertung abgeben</string>
+    <string name="mediathek_trailer_anzeigen">Trailer anzeigen</string>
+    <string name="mediathek_metadata_laden">Metadaten laden</string>
+    <string name="mediathek_cover_aendern">Cover ändern</string>
+    <string name="mediathek_weitersehen_geruebergreifend">Geräteübergreifendes Weiterschauen</string>
+    <string name="mediathek_offizielle_trailer">Offizielle Trailer</string>
+    <string name="mediathek_eigene_cover">Eigene Cover / URLs</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <!-- Entenkopf: Kreis um (54,54), Radius 30 (Durchmesser 60, innerhalb der 66dp Safe-Zone) -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M54,24 A30,30 0 1,1 84,54 A30,30 0 1,1 54,24 Z" />
+        <!-- Augen -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,43 A5,5 0 1,1 47,48 A5,5 0 1,1 42,43 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M66,43 A5,5 0 1,1 71,48 A5,5 0 1,1 66,43 Z" />
+        <!-- Schnabel -->
+        <path
+            android:fillColor="#F97316"
+            android:pathData="M48,64 Q54,70 60,64 Q54,58 48,64 Z" />
+    </group>
+</vector>

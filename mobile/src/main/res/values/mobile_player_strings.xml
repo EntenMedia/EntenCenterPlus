@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Player Controls -->
+    <string name="player_play">Wiedergabe starten</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_replay">Wiederholen</string>
+    <string name="player_previous">Vorheriger Titel</string>
+    <string name="player_next">Nächster Titel</string>
+    <string name="player_rewind_10">10 Sekunden zurück</string>
+    <string name="player_forward_10">10 Sekunden vor</string>
+    <string name="player_rewind_30">30 Sekunden zurück</string>
+    <string name="player_forward_30">30 Sekunden vor</string>
+    <string name="player_stop">Stop</string>
+
+    <!-- Player State -->
+    <string name="player_loading">Wird geladen…</string>
+    <string name="player_buffering">Pufferung…</string>
+    <string name="player_ready">Bereit</string>
+    <string name="player_ended">Beendet</string>
+    <string name="player_error">Fehler bei der Wiedergabe</string>
+    <string name="player_network_error">Netzwerkfehler</string>
+    <string name="player_unsupported_format">Nicht unterstütztes Format</string>
+    <string name="player_drm_protected">DRM-geschützter Inhalt</string>
+    <string name="player_not_available">Nicht verfügbar</string>
+    <string name="player_live">Live</string>
+    <string name="player_offline">Offline</string>
+    <string name="player_online">Online</string>
+
+    <!-- Time / Progress -->
+    <string name="player_position">Position</string>
+    <string name="player_duration">Dauer</string>
+    <string name="player_remaining">Verbleibend</string>
+    <string name="player_current_time">Aktuelle Zeit</string>
+    <string name="player_total_time">Gesamtzeit</string>
+
+    <!-- Tracks -->
+    <string name="player_audio_track">Tonspur</string>
+    <string name="player_subtitle_track">Untertitel</string>
+    <string name="player_no_subtitles">Keine Untertitel</string>
+    <string name="player_subtitle_off">Untertitel aus</string>
+    <string name="player_audio_language">Sprache</string>
+    <string name="player_audio_codec">Codec</string>
+    <string name="player_audio_default">Standard</string>
+    <string name="player_subtitle_language">Sprache</string>
+    <string name="player_subtitle_format">Format</string>
+    <string name="player_subtitle_online">Online</string>
+    <string name="player_subtitle_local">Lokal</string>
+
+    <!-- Speed -->
+    <string name="player_playback_speed">Wiedergabegeschwindigkeit</string>
+    <string name="player_speed_0_25">0,25×</string>
+    <string name="player_speed_0_5">0,5×</string>
+    <string name="player_speed_0_75">0,75×</string>
+    <string name="player_speed_1_0">1×</string>
+    <string name="player_speed_1_25">1,25×</string>
+    <string name="player_speed_1_5">1,5×</string>
+    <string name="player_speed_1_75">1,75×</string>
+    <string name="player_speed_2_0">2×</string>
+
+    <!-- Sleep Timer -->
+    <string name="player_sleep_timer">Einschlaf-Timer</string>
+    <string name="player_sleep_timer_off">Aus</string>
+    <string name="player_sleep_timer_5">5 Minuten</string>
+    <string name="player_sleep_timer_10">10 Minuten</string>
+    <string name="player_sleep_timer_15">15 Minuten</string>
+    <string name="player_sleep_timer_20">20 Minuten</string>
+    <string name="player_sleep_timer_30">30 Minuten</string>
+    <string name="player_sleep_timer_45">45 Minuten</string>
+    <string name="player_sleep_timer_60">60 Minuten</string>
+    <string name="player_sleep_timer_90">90 Minuten</string>
+    <string name="player_sleep_timer_120">120 Minuten</string>
+    <string name="player_sleep_timer_custom">Benutzerdefiniert</string>
+    <string name="player_sleep_timer_smart_home">Smart-Home-Lichter ausschalten</string>
+    <string name="player_sleep_timer_active">Einschlaf-Timer aktiv</string>
+    <string name="player_sleep_timer_remaining">Verbleibende Zeit: %1$d Minuten</string>
+
+    <!-- Equalizer -->
+    <string name="player_equalizer">Equalizer</string>
+    <string name="player_equalizer_7band">7-Band-Equalizer</string>
+    <string name="player_equalizer_preset">Voreinstellung</string>
+    <string name="player_equalizer_custom">Benutzerdefiniert</string>
+    <string name="player_equalizer_flat">Linear</string>
+    <string name="player_equalizer_bass">Bass-Booster</string>
+    <string name="player_equalizer_classical">Klassik</string>
+    <string name="player_equalizer_jazz">Jazz</string>
+    <string name="player_equalizer_rock">Rock</string>
+    <string name="player_equalizer_pop">Pop</string>
+    <string name="player_equalizer_dance">Dance</string>
+    <string name="player_equalizer_electronic">Elektronisch</string>
+    <string name="player_equalizer_hiphop">Hip-Hop</string>
+    <string name="player_equalizer_acoustic">Akustisch</string>
+    <string name="player_equalizer_vocal">Gesang</string>
+    <string name="player_equalizer_bass_boost">Bässe</string>
+    <string name="player_equalizer_midrange">Mitten</string>
+    <string name="player_equalizer_treble">Höhen</string>
+    <string name="player_equalizer_presets">Equalizer-Voreinstellungen</string>
+
+    <!-- Audio Effects -->
+    <string name="player_audio_effects">Audioeffekte</string>
+    <string name="player_replaygain">ReplayGain</string>
+    <string name="player_replaygain_on">ReplayGain ein</string>
+    <string name="player_replaygain_off">ReplayGain aus</string>
+    <string name="player_crossfade">Crossfade</string>
+    <string name="player_crossfade_on">Crossfade ein</string>
+    <string name="player_crossfade_off">Crossfade aus</string>
+    <string name="player_crossfade_duration">Crossfade-Dauer</string>
+    <string name="player_lyrics">Songtexte</string>
+    <string name="player_lyrics_none">Keine Songtexte verfügbar</string>
+    <string name="player_lyrics_loading">Songtexte werden geladen…</string>
+
+    <!-- Chapters & Bookmarks -->
+    <string name="player_chapters">Kapitel</string>
+    <string name="player_no_chapters">Keine Kapitel verfügbar</string>
+    <string name="player_bookmarks">Lesezeichen</string>
+    <string name="player_no_bookmarks">Keine Lesezeichen</string>
+    <string name="player_add_bookmark">Lesezeichen hinzufügen</string>
+    <string name="player_bookmark_added">Lesezeichen hinzugefügt</string>
+    <string name="player_bookmark_removed">Lesezeichen entfernt</string>
+    <string name="player_chapter_list">Kapitelliste</string>
+    <string name="player_bookmark_note">Notiz</string>
+
+    <!-- Intro Skip -->
+    <string name="player_skip_intro">Intro überspringen</string>
+    <string name="player_intro_detected">Intro erkannt</string>
+    <string name="player_skip_intro_now">Jetzt überspringen</string>
+
+    <!-- Next Episode -->
+    <string name="player_next_episode">Nächste Folge</string>
+    <string name="player_next_episode_autoplay">Nächste Folge automatisch abspielen</string>
+    <string name="player_next_episode_in">Nächste Folge in %1$d Sekunden</string>
+    <string name="player_skip_credits">Abspann überspringen</string>
+
+    <!-- Video Controls -->
+    <string name="player_rotate">Drehen</string>
+    <string name="player_rotate_90">90 Grad</string>
+    <string name="player_rotate_180">180 Grad</string>
+    <string name="player_rotate_270">270 Grad</string>
+    <string name="player_screenshot">Screenshot</string>
+    <string name="player_screenshot_saved">Screenshot gespeichert</string>
+    <string name="player_screenshot_error">Screenshot konnte nicht gespeichert werden</string>
+    <string name="player_fullscreen">Vollbild</string>
+    <string name="player_exit_fullscreen">Vollbild verlassen</string>
+    <string name="player_pip">Bild-in-Bild</string>
+    <string name="player_enter_pip">In Bild-in-Bild wechseln</string>
+    <string name="player_exit_pip">Bild-in-Bild beenden</string>
+
+    <!-- Brightness / Volume -->
+    <string name="player_brightness">Helligkeit</string>
+    <string name="player_volume">Lautstärke</string>
+
+    <!-- Details / Info -->
+    <string name="player_details">Details</string>
+    <string name="player_information">Informationen</string>
+    <string name="player_close">Schließen</string>
+    <string name="player_cancel">Abbrechen</string>
+    <string name="player_save">Speichern</string>
+    <string name="player_delete">Löschen</string>
+    <string name="player_retry">Wiederholen</string>
+    <string name="player_try_again">Noch einmal versuchen</string>
+    <string name="player_refresh">Aktualisieren</string>
+    <string name="player_reload">Neu laden</string>
+
+    <!-- Watchlist / Seen -->
+    <string name="player_add_to_watchlist">Zur Watchlist hinzufügen</string>
+    <string name="player_remove_from_watchlist">Von Watchlist entfernen</string>
+    <string name="player_mark_seen">Als gesehen markieren</string>
+    <string name="player_mark_unseen">Als ungesehen markieren</string>
+    <string name="player_rating">Bewertung</string>
+    <string name="player_rate">Bewerten</string>
+    <string name="player_stars">Sterne</string>
+    <string name="player_continue_watching">Weiterschauen</string>
+    <string name="player_resume">Fortsetzen</string>
+    <string name="player_restart">Neustarten</string>
+
+    <!-- Connection / NAS -->
+    <string name="player_connected">Verbunden</string>
+    <string name="player_disconnected">Getrennt</string>
+    <string name="player_nas_connected">Mit NAS verbunden</string>
+    <string name="player_nas_disconnected">Von NAS getrennt</string>
+    <string name="player_nas_offline">NAS offline</string>
+    <string name="player_nas_unreachable">NAS nicht erreichbar</string>
+    <string name="player_auth_failed">Authentifizierung fehlgeschlagen</string>
+    <string name="player_permission_denied">Zugriff verweigert</string>
+    <string name="player_file_not_found">Datei nicht gefunden</string>
+    <string name="player_stream_not_available">Stream nicht verfügbar</string>
+    <string name="player_stream_protected">Stream geschützt</string>
+    <string name="player_license_error">Lizenzfehler</string>
+    <string name="player_license_expired">Lizenz abgelaufen</string>
+    <string name="player_token_expired">Token abgelaufen</string>
+    <string name="player_check_connection">Verbindung prüfen</string>
+
+    <!-- Layout -->
+    <string name="player_adaptive_layout">Adaptives Layout</string>
+    <string name="player_phone">Handy</string>
+    <string name="player_tablet">Tablet</string>
+    <string name="player_small_screen">Kleiner Bildschirm</string>
+    <string name="player_large_screen">Großer Bildschirm</string>
+
+    <!-- Generic -->
+    <string name="player_on">An</string>
+    <string name="player_off">Aus</string>
+    <string name="player_none">Keine</string>
+    <string name="player_auto">Automatisch</string>
+    <string name="player_manual">Manuell</string>
+    <string name="player_default">Standard</string>
+    <string name="player_loading_dots">Wird geladen</string>
+    <string name="player_buffering_dots">Pufferung</string>
+    <string name="player_connecting">Verbindung wird hergestellt…</string>
+    <string name="player_disconnecting">Verbindung wird getrennt…</string>
+    <string name="player_syncing">Synchronisierung…</string>
+    <string name="player_downloading">Herunterladen…</string>
+    <string name="player_uploading">Hochladen…</string>
+    <string name="player_caching">Zwischenspeichern…</string>
+
+    <!-- Accessibility -->
+    <string name="player_content_description_play">Wiedergabe starten</string>
+    <string name="player_content_description_pause">Pause</string>
+    <string name="player_content_description_next">Nächster Titel</string>
+    <string name="player_content_description_previous">Vorheriger Titel</string>
+    <string name="player_content_description_rewind">Zurückspringen</string>
+    <string name="player_content_description_forward">Vorspringen</string>
+    <string name="player_content_description_seek_bar">Fortschrittsbalken</string>
+    <string name="player_content_description_volume">Lautstärke</string>
+    <string name="player_content_description_brightness">Helligkeit</string>
+    <string name="player_content_description_fullscreen">Vollbild</string>
+    <string name="player_content_description_pip">Bild-in-Bild</string>
+    <string name="player_content_description_audio_track">Tonspur auswählen</string>
+    <string name="player_content_description_subtitle">Untertitel auswählen</string>
+    <string name="player_content_description_speed">Wiedergabegeschwindigkeit</string>
+    <string name="player_content_description_sleep_timer">Einschlaf-Timer</string>
+    <string name="player_content_description_equalizer">Equalizer</string>
+    <string name="player_content_description_chapters">Kapitel</string>
+    <string name="player_content_description_bookmarks">Lesezeichen</string>
+    <string name="player_content_description_screenshot">Screenshot</string>
+    <string name="player_content_description_rotate">Drehen</string>
+    <string name="player_content_description_skip_intro">Intro überspringen</string>
+    <string name="player_content_description_next_episode">Nächste Folge</string>
+    <string name="player_content_description_close">Schließen</string>
+    <string name="player_content_description_details">Details anzeigen</string>
+</resources>

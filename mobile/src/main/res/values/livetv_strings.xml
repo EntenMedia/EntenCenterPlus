@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bildschirmtitel -->
+    <string name="livetv_title">Live-TV</string>
+    <string name="livetv_channels">Sender</string>
+    <string name="livetv_playlists">Wiedergabelisten</string>
+    <string name="livetv_login">Anmeldung</string>
+    <string name="livetv_epg">Programmzeitschrift</string>
+
+    <!-- Senderliste und -raster -->
+    <string name="livetv_loading_channels">Sender werden geladen…</string>
+    <string name="livetv_no_channels">Keine Sender verfügbar</string>
+    <string name="livetv_no_channels_detail">Füge eine M3U-Wiedergabeliste hinzu oder aktualisiere die Anbieter.</string>
+    <string name="livetv_search_hint">Sender suchen…</string>
+    <string name="livetv_filter_all">Alle Sender</string>
+    <string name="livetv_filter_visible">Nur sichtbare</string>
+    <string name="livetv_filter_hidden">Ausgeblendete</string>
+    <string name="livetv_sort">Sortieren</string>
+    <string name="livetv_sort_name">Name (A–Z)</string>
+    <string name="livetv_sort_provider">Anbieter</string>
+    <string name="livetv_sort_group">Gruppe</string>
+    <string name="livetv_sort_position">Senderposition</string>
+    <string name="livetv_refresh">Aktualisieren</string>
+
+    <!-- Senderkarte -->
+    <string name="livetv_channel_card_description">Sender %1$s von %2$s</string>
+    <string name="livetv_channel_hidden">Ausgeblendet</string>
+    <string name="livetv_channel_offline">Offline</string>
+    <string name="livetv_channel_recordable">Aufnehmbar</string>
+    <string name="livetv_channel_not_recordable">Nicht aufnehmbar</string>
+
+    <!-- Anbieter-Badges -->
+    <string name="livetv_provider_ard">ARD</string>
+    <string name="livetv_provider_zdf">ZDF</string>
+    <string name="livetv_provider_pluto_tv">Pluto TV</string>
+    <string name="livetv_provider_joyn">Joyn</string>
+    <string name="livetv_provider_zattoo">Zattoo</string>
+    <string name="livetv_provider_xiaomi_tv_plus">Xiaomi TV+</string>
+    <string name="livetv_provider_custom_m3u">M3U</string>
+    <string name="livetv_provider_unknown">Unbekannt</string>
+
+    <!-- EPG -->
+    <string name="livetv_epg_loading">Programm wird geladen…</string>
+    <string name="livetv_epg_no_data">Keine Programmzeitschrift verfügbar</string>
+    <string name="livetv_epg_now">Jetzt</string>
+    <string name="livetv_epg_next">Nächste Sendung</string>
+    <string name="livetv_epg_progress_title">Fortschritt</string>
+    <string name="livetv_epg_remaining">Restlaufzeit</string>
+    <string name="livetv_epg_end_time">Ende</string>
+    <string name="livetv_epg_category">Kategorie</string>
+    <string name="livetv_epg_no_current">Es läuft aktuell keine Sendung.</string>
+    <string name="livetv_epg_no_next">Es ist keine weitere Sendung geplant.</string>
+
+    <!-- Anmeldung -->
+    <string name="livetv_login_required">Anmeldung erforderlich</string>
+    <string name="livetv_login_joyn_title">Joyn anmelden</string>
+    <string name="livetv_login_zattoo_title">Zattoo anmelden</string>
+    <string name="livetv_login_email">E-Mail-Adresse</string>
+    <string name="livetv_login_password">Passwort</string>
+    <string name="livetv_login_sign_in">Anmelden</string>
+    <string name="livetv_login_cancel">Abbrechen</string>
+    <string name="livetv_login_success">Anmeldung erfolgreich</string>
+    <string name="livetv_login_failed">Anmeldung fehlgeschlagen</string>
+    <string name="livetv_login_invalid_credentials">Ungültige E-Mail-Adresse oder Passwort.</string>
+    <string name="livetv_login_session_expired">Die Sitzung ist abgelaufen. Bitte melde dich erneut an.</string>
+    <string name="livetv_login_try_again">Bitte versuche es später erneut.</string>
+
+    <!-- Eigene M3U-Wiedergabelisten -->
+    <string name="livetv_playlist_add_title">Wiedergabeliste hinzufügen</string>
+    <string name="livetv_playlist_edit_title">Wiedergabeliste bearbeiten</string>
+    <string name="livetv_playlist_name">Name</string>
+    <string name="livetv_playlist_name_hint">z. B. Meine Sender</string>
+    <string name="livetv_playlist_url">URL</string>
+    <string name="livetv_playlist_url_hint">https://example.com/playlist.m3u</string>
+    <string name="livetv_playlist_file">Lokale Datei</string>
+    <string name="livetv_playlist_epg_url">EPG-URL (XMLTV)</string>
+    <string name="livetv_playlist_epg_url_hint">https://example.com/epg.xmltv</string>
+    <string name="livetv_playlist_enabled">Wiedergabeliste aktiviert</string>
+    <string name="livetv_playlist_auto_reload">Automatisch neu laden</string>
+    <string name="livetv_playlist_reload_every">Alle</string>
+    <string name="livetv_playlist_hours">Stunde(n)</string>
+    <string name="livetv_playlist_save">Speichern</string>
+    <string name="livetv_playlist_delete">Löschen</string>
+    <string name="livetv_playlist_delete_confirm">Diese Wiedergabeliste wirklich löschen? Alle zugehörigen Sender werden entfernt.</string>
+    <string name="livetv_playlist_reload">Jetzt neu laden</string>
+    <string name="livetv_playlist_loading">Wiedergabeliste wird geladen…</string>
+    <string name="livetv_playlist_loaded">Wiedergabeliste geladen</string>
+    <string name="livetv_playlist_error">Fehler beim Laden der Wiedergabeliste</string>
+    <string name="livetv_playlist_invalid_url">Ungültige URL oder Datei nicht erreichbar.</string>
+    <string name="livetv_playlist_no_entries">Keine Sender in der Wiedergabeliste gefunden.</string>
+    <string name="livetv_playlist_duplicates_removed">Doppelte Einträge wurden entfernt.</string>
+    <string name="livetv_playlist_select_file">Datei auswählen</string>
+
+    <!-- Stream und Wiedergabe -->
+    <string name="livetv_stream_resolving">Stream wird vorbereitet…</string>
+    <string name="livetv_stream_error">Der Stream kann nicht abgespielt werden.</string>
+    <string name="livetv_stream_not_available">Der Stream ist aktuell nicht verfügbar.</string>
+    <string name="livetv_stream_unsupported">Dieses Stream-Format wird nicht unterstützt.</string>
+    <string name="livetv_stream_drm_notice">Dieser Stream ist durch DRM geschützt und kann nicht aufgenommen werden.</string>
+    <string name="livetv_stream_drm_widevine">Widevine DRM erforderlich</string>
+    <string name="livetv_stream_headers">Benutzerdefinierte HTTP-Header</string>
+
+    <!-- Zattoo TV-Limit -->
+    <string name="livetv_zattoo_tv_limit_title">TV-Nutzungslimit</string>
+    <string name="livetv_zattoo_tv_limit_message">Auf diesem Gerät sind monatlich 30 Stunden erlaubt. Verbleibend: %1$s Stunden.</string>
+    <string name="livetv_zattoo_tv_limit_exceeded">Das monatliche TV-Limit von 30 Stunden ist erreicht.</string>
+    <string name="livetv_zattoo_tv_limit_unlimited">Unbegrenzt (mobiles Gerät)</string>
+
+    <!-- Senderverwaltung -->
+    <string name="livetv_hide_channel">Sender ausblenden</string>
+    <string name="livetv_show_channel">Sender einblenden</string>
+    <string name="livetv_reorder_title">Sender sortieren</string>
+    <string name="livetv_reorder_instruction">Lange auf einen Sender drücken, um ihn zu verschieben. Danach ablegen.</string>
+    <string name="livetv_reorder_done">Fertig</string>
+    <string name="livetv_reorder_cancel">Abbrechen</string>
+    <string name="livetv_sorting_saved">Reihenfolge gespeichert</string>
+
+    <!-- Fehler und Status -->
+    <string name="livetv_error_network">Netzwerkfehler. Prüfe deine Internetverbindung.</string>
+    <string name="livetv_error_server">Serverfehler. Bitte versuche es später erneut.</string>
+    <string name="livetv_error_auth">Authentifizierung fehlgeschlagen.</string>
+    <string name="livetv_error_unknown">Ein unbekannter Fehler ist aufgetreten.</string>
+    <string name="livetv_retry">Wiederholen</string>
+    <string name="livetv_loading">Laden…</string>
+    <string name="livetv_provider">Anbieter</string>
+    <string name="livetv_group">Gruppe</string>
+    <string name="livetv_visible">Sichtbar</string>
+    <string name="livetv_hidden">Ausgeblendet</string>
+</resources>

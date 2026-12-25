@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">EntenCenter+</string>
+
+    <!-- Allgemeine Status- und Fehlermeldungen -->
+    <string name="status_loading">Laden…</string>
+    <string name="status_ready">Bereit</string>
+    <string name="status_synchronizing">Synchronisiere…</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_online">Online</string>
+
+    <string name="error_unknown">Unbekannter Fehler</string>
+    <string name="error_network">Netzwerkfehler</string>
+    <string name="error_no_internet">Keine Internetverbindung</string>
+    <string name="error_nas_unreachable">NAS nicht erreichbar</string>
+    <string name="error_nas_auth">Anmeldung am NAS fehlgeschlagen</string>
+    <string name="error_nas_permission">Keine Berechtigung für diesen Vorgang</string>
+    <string name="error_timeout">Zeitüberschreitung</string>
+    <string name="error_not_found">Nicht gefunden</string>
+    <string name="error_unsupported">Nicht unterstützt</string>
+    <string name="error_invalid_format">Ungültiges Format</string>
+    <string name="error_storage">Speicherfehler</string>
+    <string name="error_drm">DRM-Fehler</string>
+    <string name="error_codec">Codec nicht unterstützt</string>
+
+    <!-- NAS-Verbindung -->
+    <string name="nas_connection_success">Verbindung zum NAS hergestellt</string>
+    <string name="nas_connection_failed">Verbindung zum NAS fehlgeschlagen</string>
+    <string name="nas_test_connection">Verbindung testen</string>
+    <string name="nas_test_successful">Verbindungstest erfolgreich</string>
+    <string name="nas_test_failed">Verbindungstest fehlgeschlagen</string>
+    <string name="nas_credentials_required">Anmeldeinformationen erforderlich</string>
+    <string name="nas_invalid_credentials">Ungültiger Benutzername oder Passwort</string>
+    <string name="nas_2fa_required">Zwei-Faktor-Authentifizierung erforderlich</string>
+    <string name="nas_guest_access">Gastzugang</string>
+    <string name="nas_no_write_access">Kein Schreibzugriff auf das NAS</string>
+    <string name="nas_smb1_rejected">SMB 1 wird aus Sicherheitsgründen nicht unterstützt</string>
+    <string name="nas_vpn_warning">SMB über das Internet ist nicht sicher. Bitte verwenden Sie VPN, MyFRITZ! oder eine HTTPS-Server-Schnittstelle mit TLS.</string>
+    <string name="nas_wake_on_lan_sent">Wake-on-LAN gesendet</string>
+    <string name="nas_wake_on_lan_failed">Wake-on-LAN konnte nicht gesendet werden</string>
+    <string name="nas_multiple_supported">Mehrere NAS werden unterstützt</string>
+    <string name="nas_remote_access_allowed">Fernzugriff erlaubt</string>
+    <string name="nas_remote_access_not_allowed">Fernzugriff nicht erlaubt</string>
+
+    <!-- NAS-Protokolle -->
+    <string name="protocol_smb">SMB</string>
+    <string name="protocol_webdav">WebDAV</string>
+    <string name="protocol_ftp">FTP</string>
+    <string name="protocol_ftps">FTPS</string>
+    <string name="protocol_sftp">SFTP</string>
+    <string name="protocol_nfs">NFS</string>
+    <string name="protocol_upnp">UPnP/DLNA</string>
+    <string name="protocol_fritzbox">FRITZ!Box</string>
+    <string name="protocol_dsm">Synology DSM</string>
+    <string name="protocol_qts">QNAP QTS</string>
+    <string name="protocol_truenas">TrueNAS</string>
+
+    <!-- Anmeldemethoden -->
+    <string name="auth_username_password">Benutzername / Passwort</string>
+    <string name="auth_guest">Gastzugang</string>
+    <string name="auth_totp">Zwei-Faktor (TOTP)</string>
+    <string name="auth_api_key">API-Schlüssel / Token</string>
+    <string name="auth_ssh_key">SSH-Schlüssel</string>
+    <string name="auth_certificate">Zertifikat</string>
+    <string name="auth_ntlm">Windows-Domäne (NTLM)</string>
+    <string name="auth_kerberos">Windows-Domäne (Kerberos)</string>
+    <string name="auth_vpn">VPN / eigene Adresse</string>
+    <string name="auth_myfritz">MyFRITZ!</string>
+    <string name="auth_quickconnect">QuickConnect / myQNAPcloud (optional)</string>
+    <string name="auth_tokenless_heimnetz">Tokenlose Anmeldung im Heimnetz</string>
+    <string name="auth_tokenless_disabled">Tokenlose Anmeldung ist deaktiviert</string>
+
+    <!-- Benutzerprofile -->
+    <string name="profile_admin">Administrator</string>
+    <string name="profile_standard">Standardprofil</string>
+    <string name="profile_fsk_0">Freigabe ab 0 Jahren</string>
+    <string name="profile_fsk_6">Freigabe ab 6 Jahren</string>
+    <string name="profile_fsk_12">Freigabe ab 12 Jahren</string>
+    <string name="profile_fsk_16">Freigabe ab 16 Jahren</string>
+    <string name="profile_fsk_18">Freigabe ab 18 Jahren</string>
+    <string name="profile_fsk_locked">Inhalt nicht für dieses Profil freigegeben</string>
+    <string name="profile_password_too_short">Das Passwort ist zu kurz</string>
+    <string name="profile_name_changed">Profilname wurde aktualisiert</string>
+    <string name="profile_picture_changed">Profilbild wurde aktualisiert</string>
+    <string name="profile_credentials_encrypted">Anmeldedaten verschlüsselt gespeichert</string>
+
+    <!-- Synchronisation -->
+    <string name="sync_in_progress">Synchronisation läuft…</string>
+    <string name="sync_completed">Synchronisation abgeschlossen</string>
+    <string name="sync_failed">Synchronisation fehlgeschlagen</string>
+    <string name="sync_conflict">Datenkonflikt erkannt</string>
+    <string name="sync_backup_before_change">Backup wird erstellt, bevor Änderungen übernommen werden</string>
+    <string name="sync_wal_active">Schreibprotokoll (WAL) ist aktiv</string>
+
+    <!-- Medien und Metadaten -->
+    <string name="media_not_found">Medium nicht gefunden</string>
+    <string name="media_not_available">Medium vorübergehend nicht verfügbar</string>
+    <string name="metadata_loaded">Metadaten geladen</string>
+    <string name="metadata_error">Fehler beim Laden der Metadaten</string>
+    <string name="metadata_tmdb_error">TMDB-Dienst nicht verfügbar</string>
+    <string name="metadata_itunes_error">iTunes-Dienst nicht verfügbar</string>
+    <string name="metadata_tvmaze_error">TVMaze-Dienst nicht verfügbar</string>
+    <string name="metadata_wikipedia_error">Wikipedia-Dienst nicht verfügbar</string>
+    <string name="metadata_manual_search">Manuelle Metadatensuche</string>
+    <string name="metadata_cover_select">Cover auswählen</string>
+    <string name="metadata_trailer">Offizieller Trailer</string>
+
+    <!-- Player -->
+    <string name="player_buffering">Pufferung…</string>
+    <string name="player_ready">Bereit zur Wiedergabe</string>
+    <string name="player_drm_error">DRM-Fehler: Dieser Stream kann nicht wiedergegeben werden</string>
+    <string name="player_codec_unsupported">Der verwendete Codec wird nicht unterstützt</string>
+    <string name="player_live_drm_not_recordable">DRM-geschützte Streams können nicht aufgenommen werden</string>
+    <string name="player_intro_skip">Intro überspringen</string>
+    <string name="player_subtitle">Untertitel</string>
+    <string name="player_replaygain">ReplayGain</string>
+    <string name="player_crossfade">Crossfade</string>
+    <string name="player_night_mode">Nachtmodus</string>
+    <string name="player_lyrics">Songtexte</string>
+    <string name="player_endless_mix">Endlos-Mix</string>
+    <string name="player_upscaling">Upscaling und Bildverbesserung</string>
+    <string name="player_upscaling_warning">Diese Option kann auf schwachen Geräten die Leistung beeinträchtigen. Standardmäßig deaktiviert.</string>
+
+    <!-- Live-TV -->
+    <string name="livetv_channel_unavailable">Sender vorübergehend nicht verfügbar</string>
+    <string name="livetv_channel_offline">Sender ist offline</string>
+    <string name="livetv_epg_error">Fehler beim Laden des EPG</string>
+    <string name="livetv_epg_no_data">Keine EPG-Daten verfügbar</string>
+    <string name="livetv_stream_error">Stream-Fehler</string>
+    <string name="livetv_login_required">Anmeldung erforderlich</string>
+    <string name="livetv_provider_registered">Anbieter registriert</string>
+    <string name="livetv_m3u_playlist">Eigene M3U-Playlist</string>
+    <string name="livetv_m3u_invalid">Ungültige M3U-Playlist</string>
+    <string name="livetv_m3u_duplicate">Duplikat erkannt und übersprungen</string>
+    <string name="livetv_m3u_broken_line">Beschädigte Zeile übersprungen</string>
+    <string name="livetv_zattoo_limit_title">Zattoo Free Limit</string>
+    <string name="livetv_zattoo_limit_message">Auf großen Bildschirmen ist Zattoo Free auf 30 Stunden pro Monat begrenzt.</string>
+    <string name="livetv_channel_hidden">Sender ausgeblendet</string>
+    <string name="livetv_channel_visible">Sender eingeblendet</string>
+    <string name="livetv_end_of_life">Dieser Sender wird eingestellt und ist nicht mehr verfügbar.</string>
+
+    <!-- Aufnahme -->
+    <string name="recording_started">Aufnahme gestartet</string>
+    <string name="recording_stopped">Aufnahme gestoppt</string>
+    <string name="recording_failed">Aufnahme fehlgeschlagen</string>
+    <string name="recording_quota_exceeded">Speicherkontingent erreicht</string>
+    <string name="recording_quota_user">Kontingent für diesen Benutzer erreicht</string>
+    <string name="recording_retention_expired">Aufbewahrungsdauer abgelaufen</string>
+    <string name="recording_drm_blocked">Aufnahme nicht möglich (DRM-geschützter Stream)</string>
+    <string name="recording_quality_selected">Aufnahmequalität ausgewählt</string>
+    <string name="recording_on_nas">Aufnahme wird auf dem NAS ausgeführt</string>
+    <string name="recording_manage">Aufnahmen verwalten</string>
+    <string name="recording_delete">Aufnahme löschen</string>
+
+    <!-- Sicherheit und Verschlüsselung -->
+    <string name="security_keystore_error">Fehler beim Zugriff auf den sicheren Speicher (Keystore)</string>
+    <string name="security_credential_saved">Anmeldedaten gespeichert</string>
+    <string name="security_credential_removed">Anmeldedaten entfernt</string>
+    <string name="security_encryption_aes256">AES-256-Verschlüsselung aktiv</string>
+    <string name="security_self_signed_cert">Selbstsigniertes Zertifikat erkannt. Bitte bestätigen Sie, dass Sie diesem NAS vertrauen.</string>
+    <string name="security_certificate_invalid">Ungültiges Zertifikat</string>
+
+    <!-- Netzwerk -->
+    <string name="network_wifi_home">Heimnetzwerk erkannt</string>
+    <string name="network_wifi_remote">Fremdes Netzwerk erkannt</string>
+    <string name="network_buffer_adjusted">Puffer an Netzwerk angepasst</string>
+    <string name="network_diagnosis">Netzwerkdiagnose</string>
+    <string name="network_diagnosis_ok">Netzwerkverbindung in Ordnung</string>
+    <string name="network_diagnosis_failed">Netzwerkverbindung nicht verfügbar</string>
+    <string name="network_mdns">mDNS-Erkennung</string>
+    <string name="network_ssdp">SSDP-Erkennung</string>
+    <string name="network_port_scan">Port-Scan</string>
+
+    <!-- Core-Modul allgemein -->
+    <string name="core_repository_error">Repository-Fehler</string>
+    <string name="core_client_error">NAS-Client-Fehler</string>
+    <string name="core_sync_conflict_resolve">Konflikt automatisch aufgelöst</string>
+    <string name="core_schema_migration">Datenbankschema wird migriert</string>
+    <string name="core_backup_created">Backup erstellt</string>
+    <string name="core_local_cache">Lokaler Zwischenspeicher</string>
+    <string name="core_cache_cleared">Zwischenspeicher geleert</string>
+</resources>

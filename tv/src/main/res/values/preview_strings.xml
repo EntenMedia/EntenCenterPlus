@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bildgalerie -->
+    <string name="preview_gallery_title">Bildgalerie</string>
+    <string name="preview_gallery_empty">Keine Bilder gefunden</string>
+    <string name="preview_gallery_loading">Bilder werden geladen…</string>
+    <string name="preview_gallery_folder">Ordner</string>
+    <string name="preview_gallery_image">Bild</string>
+    <string name="preview_gallery_no_thumbnail">Keine Vorschau verfügbar</string>
+    <string name="preview_gallery_image_details">Bilddetails</string>
+    <string name="preview_gallery_resolution">Auflösung</string>
+    <string name="preview_gallery_file_size">Dateigröße</string>
+    <string name="preview_gallery_taken_at">Aufnahmedatum</string>
+    <string name="preview_gallery_open_in_fullscreen">Im Vollbild öffnen</string>
+    <string name="preview_gallery_start_slideshow">Diashow starten</string>
+
+    <!-- Diashow -->
+    <string name="slideshow_title">Diashow</string>
+    <string name="slideshow_pause">Pause</string>
+    <string name="slideshow_play">Weiter</string>
+    <string name="slideshow_next">Nächstes Bild</string>
+    <string name="slideshow_previous">Vorheriges Bild</string>
+    <string name="slideshow_exit">Beenden</string>
+    <string name="slideshow_settings">Einstellungen</string>
+    <string name="slideshow_interval">Bildintervall</string>
+    <string name="slideshow_transition">Übergang</string>
+    <string name="slideshow_repeat">Wiederholen</string>
+    <string name="slideshow_shuffle">Zufallswiedergabe</string>
+    <string name="slideshow_seconds">Sekunden</string>
+    <string name="slideshow_off">Aus</string>
+    <string name="slideshow_on">Ein</string>
+    <string name="slideshow_image_of">Bild %1$d von %2$d</string>
+    <string name="slideshow_close">Schließen</string>
+    <string name="slideshow_apply">Übernehmen</string>
+
+    <!-- Dokumentvorschau -->
+    <string name="preview_document_title">Dokumentvorschau</string>
+    <string name="preview_document_empty">Keine Dokumente gefunden</string>
+    <string name="preview_document_loading">Dokument wird geladen…</string>
+    <string name="preview_document_page">Seite</string>
+    <string name="preview_document_of">von</string>
+    <string name="preview_document_pages">Seiten</string>
+    <string name="preview_document_mime_type">Dateityp</string>
+    <string name="preview_document_not_supported">Dieser Dokumenttyp wird nicht unterstützt</string>
+    <string name="preview_document_render_error">Fehler beim Rendern der Seite</string>
+    <string name="preview_document_zoom_in">Vergrößern</string>
+    <string name="preview_document_zoom_out">Verkleinern</string>
+    <string name="preview_document_fit_page">An Seite anpassen</string>
+    <string name="preview_document_rotate">Drehen</string>
+
+    <!-- Allgemeine Vorschau -->
+    <string name="preview_error_load">Fehler beim Laden</string>
+    <string name="preview_error_network">Netzwerkfehler – NAS nicht erreichbar</string>
+    <string name="preview_error_permission">Keine Zugriffsberechtigung</string>
+    <string name="preview_retry">Erneut versuchen</string>
+    <string name="preview_back">Zurück</string>
+    <string name="preview_menu">Menü</string>
+    <string name="preview_info">Informationen</string>
+    <string name="preview_delete">Löschen</string>
+    <string name="preview_rename">Umbenennen</string>
+    <string name="preview_details">Details</string>
+
+    <!-- Zugriffsbeschreibungen für TV-Fokus -->
+    <string name="preview_content_description_image">Bildvorschau</string>
+    <string name="preview_content_description_document">Dokumentvorschau</string>
+    <string name="preview_content_description_folder">Ordner öffnen</string>
+    <string name="preview_content_description_next">Nächstes Element</string>
+    <string name="preview_content_description_previous">Vorheriges Element</string>
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kategorien -->
+    <string name="category_movies">Filme</string>
+    <string name="category_series">Serien</string>
+    <string name="category_music">Musik</string>
+    <string name="category_images">Bilder</string>
+    <string name="category_documents">Dokumente</string>
+    <string name="category_other">Sonstiges</string>
+    <string name="category_all">Alle</string>
+
+    <!-- Bildschirmtitel -->
+    <string name="screen_mediathek">Mediathek</string>
+    <string name="screen_movie_detail">Film-Details</string>
+    <string name="screen_series_detail">Serien-Details</string>
+    <string name="screen_music_detail">Musik-Details</string>
+    <string name="screen_image_gallery">Bildergalerie</string>
+    <string name="screen_document_preview">Dokumentvorschau</string>
+    <string name="screen_search">Suche</string>
+    <string name="screen_watchlist">Watchlist</string>
+    <string name="screen_continue_watching">Weiterschauen</string>
+    <string name="screen_genre_filter">Genre-Filter</string>
+
+    <!-- Suche -->
+    <string name="search_hint">Titel, Genre, Schauspieler oder Künstler suchen…</string>
+    <string name="search_results">Suchergebnisse</string>
+    <string name="search_no_results">Keine Ergebnisse gefunden</string>
+    <string name="search_searching">Suche läuft…</string>
+
+    <!-- Filter und Sortierung -->
+    <string name="filter_title">Filter</string>
+    <string name="filter_genre">Genre</string>
+    <string name="filter_letter">Anfangsbuchstabe</string>
+    <string name="filter_all_genres">Alle Genres</string>
+    <string name="sort_title">Sortierung</string>
+    <string name="sort_name_asc">Titel (A–Z)</string>
+    <string name="sort_name_desc">Titel (Z–A)</string>
+    <string name="sort_year_desc">Jahr (neueste zuerst)</string>
+    <string name="sort_year_asc">Jahr (älteste zuerst)</string>
+    <string name="sort_rating_desc">Bewertung (höchste zuerst)</string>
+    <string name="sort_date_added_desc">Hinzugefügt (neueste zuerst)</string>
+
+    <!-- Watchlist -->
+    <string name="watchlist_empty">Deine Watchlist ist leer.</string>
+    <string name="watchlist_add_hint">Titel zur Watchlist hinzufügen, um sie später wiederzufinden.</string>
+    <string name="watchlist_added">Zur Watchlist hinzugefügt</string>
+    <string name="watchlist_removed">Von der Watchlist entfernt</string>
+    <string name="watchlist_button_add">Zur Watchlist</string>
+    <string name="watchlist_button_remove">Von Watchlist entfernen</string>
+
+    <!-- Weiterschauen -->
+    <string name="continue_watching_empty">Nichts zum Weiterschauen.</string>
+    <string name="continue_watching_hint">Hier erscheinen Titel, die du begonnen hast.</string>
+    <string name="continue_watching_resume">Weiterspielen</string>
+    <string name="continue_watching_progress">Fortschritt</string>
+
+    <!-- Details allgemein -->
+    <string name="detail_play">Abspielen</string>
+    <string name="detail_trailer">Trailer</string>
+    <string name="detail_overview">Beschreibung</string>
+    <string name="detail_genres">Genres</string>
+    <string name="detail_year">Jahr</string>
+    <string name="detail_duration">Dauer</string>
+    <string name="detail_rating">Bewertung</string>
+    <string name="detail_director">Regie</string>
+    <string name="detail_cast">Darsteller</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_language">Sprache</string>
+    <string name="detail_resolution">Auflösung</string>
+    <string name="detail_codec">Codec</string>
+    <string name="detail_container">Container</string>
+    <string name="detail_bitrate">Bitrate</string>
+    <string name="detail_no_metadata">Keine Metadaten verfügbar</string>
+    <string name="detail_loading">Lade Details…</string>
+
+    <!-- Bewertung -->
+    <string name="rating_title">Deine Bewertung</string>
+    <string name="rating_hint">Bitte erst nach dem Ansehen bewerten</string>
+    <string name="rating_saved">Bewertung gespeichert</string>
+    <string name="rating_stars">Sternebewertung</string>
+
+    <!-- Gesehen / Favorit -->
+    <string name="mark_seen">Als gesehen markieren</string>
+    <string name="mark_unseen">Als ungesehen markieren</string>
+    <string name="mark_seen_toast">Als gesehen markiert</string>
+    <string name="mark_unseen_toast">Als ungesehen markiert</string>
+    <string name="favorite">Favorit</string>
+    <string name="favorite_added">Zu den Favoriten hinzugefügt</string>
+    <string name="favorite_removed">Von den Favoriten entfernt</string>
+
+    <!-- Ausblenden -->
+    <string name="hide_title">Titel ausblenden</string>
+    <string name="hide_confirm">Dieser Titel wird in deiner Ansicht ausgeblendet.</string>
+    <string name="hide_toast">Titel ausgeblendet</string>
+    <string name="unhide_title">Titel wieder einblenden</string>
+
+    <!-- Leere Zustände -->
+    <string name="empty_library">Keine Medien in dieser Rubrik gefunden.</string>
+    <string name="empty_watchlist">Keine Titel auf der Watchlist.</string>
+    <string name="empty_continue">Keine unterbrochenen Wiedergaben.</string>
+    <string name="empty_search">Keine passenden Titel gefunden.</string>
+
+    <!-- Fehler -->
+    <string name="error_load_failed">Fehler beim Laden der Medien.</string>
+    <string name="error_metadata_failed">Metadaten konnten nicht geladen werden.</string>
+    <string name="error_network">Netzwerkfehler. Bitte prüfe deine Verbindung.</string>
+    <string name="error_unknown">Ein unbekannter Fehler ist aufgetreten.</string>
+    <string name="retry">Erneut versuchen</string>
+
+    <!-- Komponenten -->
+    <string name="component_poster">Poster</string>
+    <string name="component_genre_chip">Genre</string>
+    <string name="component_watchlist_button">Watchlist</string>
+    <string name="component_rating_stars">Bewertung</string>
+    <string name="component_continue_row">Weiterschauen</string>
+    <string name="component_sort_menu">Sortieren nach</string>
+
+    <!-- Navigation -->
+    <string name="nav_back">Zurück</string>
+    <string name="nav_home">Start</string>
+</resources>

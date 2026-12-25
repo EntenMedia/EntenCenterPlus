@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EntenCenter.Tv" parent="Theme.EntenCenter.Core">
+        <!-- Hintergrund (dunkel) -->
+        <item name="android:colorBackground">#0F172A</item>
+        <item name="colorOnBackground">#F8FAFC</item>
+        <item name="android:windowBackground">#0F172A</item>
+
+        <!-- Oberfläche (dunkel) -->
+        <item name="colorSurface">#1E293B</item>
+        <item name="colorOnSurface">#F8FAFC</item>
+        <item name="colorSurfaceContainer">#334155</item>
+        <item name="colorSurfaceContainerHigh">#475569</item>
+
+        <!-- Primär (Amber, auf Dunkel gut lesbar) -->
+        <item name="colorPrimary">#FBBF24</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorPrimaryContainer">#451A03</item>
+        <item name="colorOnPrimaryContainer">#FEF3C7</item>
+
+        <!-- Sekundär (Blau, auf Dunkel abgestimmt) -->
+        <item name="colorSecondary">#60A5FA</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorSecondaryContainer">#1E3A8A</item>
+        <item name="colorOnSecondaryContainer">#DBEAFE</item>
+
+        <!-- Tertiär (Grün, auf Dunkel abgestimmt) -->
+        <item name="colorTertiary">#34D399</item>
+        <item name="colorOnTertiary">#000000</item>
+        <item name="colorTertiaryContainer">#064E3B</item>
+        <item name="colorOnTertiaryContainer">#D1FAE5</item>
+
+        <!-- Fehler -->
+        <item name="colorError">#F87171</item>
+        <item name="colorOnError">#000000</item>
+        <item name="colorErrorContainer">#450A0A</item>
+        <item name="colorOnErrorContainer">#FEE2E2</item>
+
+        <!-- Umrisse (dunkel) -->
+        <item name="colorOutline">#334155</item>
+        <item name="colorOutlineVariant">#475569</item>
+
+        <!-- Inverser Modus für helle Oberflächen auf dunklem Hintergrund -->
+        <item name="colorInverseSurface">#F8FAFC</item>
+        <item name="colorInverseOnSurface">#0F172A</item>
+        <item name="colorInversePrimary">#FBBF24</item>
+
+        <!-- Scrim für Overlays und Dialoge -->
+        <item name="colorScrim">#80000000</item>
+
+        <!-- Fenster -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+
+        <!-- Komponenten-Stile (Dark) -->
+        <item name="materialButtonStyle">@style/Widget.EntenCenter.Tv.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.EntenCenter.Tv.Card</item>
+    </style>
+
+    <style name="Widget.EntenCenter.Tv.Button" parent="Widget.Material3.Button">
+        <item name="rippleColor">#33FFFFFF</item>
+    </style>
+
+    <style name="Widget.EntenCenter.Tv.Card" parent="Widget.Material3.Card">
+        <item name="cardBackgroundColor">#1E293B</item>
+        <item name="strokeColor">#334155</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>

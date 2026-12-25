@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Live-TV Hauptbildschirm -->
+    <string name="livetv_title">Live-TV</string>
+    <string name="livetv_subtitle">Sender und Programmzeitschrift</string>
+    <string name="livetv_channels">Sender</string>
+    <string name="livetv_filter_sort">Filter &amp; Sortierung</string>
+    <string name="livetv_search_placeholder">Nach Sendern suchen…</string>
+    <string name="livetv_no_channels_subtitle">Keine Sender gefunden. Fügen Sie eine Playliste hinzu oder aktualisieren Sie die Anbieter.</string>
+    <string name="livetv_retry">Erneut versuchen</string>
+    <string name="livetv_loading">Sender werden geladen…</string>
+    <string name="livetv_loading_epg">Programmzeitschrift wird geladen…</string>
+    <string name="livetv_error">Fehler beim Laden der Sender</string>
+    <string name="livetv_error_retry">Erneut versuchen</string>
+    <string name="livetv_empty">Keine Sender verfügbar</string>
+    <string name="livetv_empty_detail">Fügen Sie eine Playliste hinzu oder aktualisieren Sie die Anbieter.</string>
+    <string name="livetv_no_channels">Keine Sender gefunden</string>
+    <string name="livetv_search">Suche</string>
+    <string name="livetv_search_hint">Sender suchen…</string>
+    <string name="livetv_filter">Filter</string>
+    <string name="livetv_filter_all">Alle Sender</string>
+    <string name="livetv_filter_visible">Eingeblendete</string>
+    <string name="livetv_filter_hidden">Ausgeblendete</string>
+    <string name="livetv_sort">Sortierung</string>
+    <string name="livetv_sort_name">Name (A–Z)</string>
+    <string name="livetv_sort_position">Senderposition</string>
+    <string name="livetv_sort_provider">Anbieter</string>
+    <string name="livetv_sort_group">Gruppe</string>
+    <string name="livetv_provider">Anbieter</string>
+    <string name="livetv_group">Gruppe</string>
+    <string name="livetv_all_groups">Alle Gruppen</string>
+    <string name="livetv_show_hidden">Ausgeblendete anzeigen</string>
+    <string name="livetv_hide_channel">Sender ausblenden</string>
+    <string name="livetv_show_channel">Sender einblenden</string>
+    <string name="livetv_reorder">Sender sortieren</string>
+    <string name="livetv_reorder_done">Fertig</string>
+    <string name="livetv_reorder_cancel">Abbrechen</string>
+    <string name="livetv_reorder_instruction">OK: Sender auswählen / ablegen. Hoch/Runter: verschieben.</string>
+    <string name="livetv_watch_now">Jetzt ansehen</string>
+    <string name="livetv_epg">Programmzeitschrift</string>
+    <string name="livetv_current">Jetzt</string>
+    <string name="livetv_next">Nächste Sendung</string>
+    <string name="livetv_remaining">Restlaufzeit</string>
+    <string name="livetv_end">Ende</string>
+    <string name="livetv_no_epg">Keine Programmzeitschrift verfügbar</string>
+    <string name="livetv_refresh">Aktualisieren</string>
+    <string name="livetv_refresh_all">Alle Anbieter aktualisieren</string>
+    <string name="livetv_refreshing">Aktualisierung läuft…</string>
+    <string name="livetv_provider_login_required">Anmeldung erforderlich</string>
+    <string name="livetv_provider_login_now">Jetzt anmelden</string>
+    <string name="livetv_stream_error">Stream kann nicht wiedergegeben werden</string>
+    <string name="livetv_stream_error_detail">Der Stream ist vorübergehend nicht verfügbar oder beschädigt.</string>
+    <string name="livetv_drm_not_supported">DRM-geschützter Stream wird auf diesem Gerät nicht unterstützt.</string>
+    <string name="livetv_not_recordable">Dieser Sender kann nicht aufgenommen werden.</string>
+
+    <!-- Senderliste / Raster -->
+    <string name="channel_list_title">Senderliste</string>
+    <string name="channel_grid_title">Senderraster</string>
+    <string name="channel_list_empty">Keine Sender in dieser Ansicht</string>
+    <string name="channel_hidden">Ausgeblendet</string>
+    <string name="channel_visible">Einblendet</string>
+    <string name="channel_provider">Anbieter</string>
+    <string name="channel_group">Gruppe</string>
+    <string name="channel_no_logo">Kein Logo</string>
+
+    <!-- EPG Overlay -->
+    <string name="epg_overlay_title">Programmzeitschrift</string>
+    <string name="epg_overlay_current_program">Laufende Sendung</string>
+    <string name="epg_overlay_next_program">Nächste Sendung</string>
+    <string name="epg_overlay_progress">Fortschritt</string>
+    <string name="epg_overlay_close">Schließen</string>
+    <string name="epg_overlay_switch_channel">Sender wechseln</string>
+    <string name="epg_no_data">Keine EPG-Daten für diesen Sender</string>
+    <string name="epg_loading">EPG wird geladen…</string>
+
+    <!-- EPG Program Card -->
+    <string name="epg_card_title">Titel</string>
+    <string name="epg_card_description">Beschreibung</string>
+    <string name="epg_card_time">Zeit</string>
+    <string name="epg_card_duration">Dauer</string>
+    <string name="epg_card_category">Kategorie</string>
+    <string name="epg_card_live">LIVE</string>
+
+    <!-- Channel Card -->
+    <string name="channel_card_name">Sender</string>
+    <string name="channel_card_hidden_badge">Ausgeblendet</string>
+    <string name="channel_card_provider_badge">Anbieter</string>
+    <string name="channel_card_select">Auswählen</string>
+
+    <!-- Provider Login -->
+    <string name="provider_login_title">Anmeldung</string>
+    <string name="provider_login_subtitle">Melden Sie sich an, um Sender zu empfangen</string>
+    <string name="provider_login_joyn">Joyn</string>
+    <string name="provider_login_zattoo">Zattoo</string>
+    <string name="provider_login_username">E-Mail oder Benutzername</string>
+    <string name="provider_login_password">Passwort</string>
+    <string name="provider_login_login">Anmelden</string>
+    <string name="provider_login_logout">Abmelden</string>
+    <string name="provider_login_logged_in">Angemeldet als</string>
+    <string name="provider_login_error">Anmeldung fehlgeschlagen</string>
+    <string name="provider_login_error_invalid">Ungültige E-Mail oder Passwort.</string>
+    <string name="provider_login_error_network">Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung.</string>
+    <string name="provider_login_error_unknown">Unbekannter Fehler bei der Anmeldung.</string>
+    <string name="provider_login_session_expired">Die Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.</string>
+    <string name="provider_login_totp">Zweistufige Authentifizierung (TOTP)</string>
+    <string name="provider_login_totp_code">Bestätigungscode</string>
+    <string name="provider_login_totp_hint">6-stelliger Code</string>
+
+    <!-- Custom Playlist -->
+    <string name="custom_playlist_title">Eigene Playlisten</string>
+    <string name="custom_playlist_subtitle">M3U-Playlisten verwalten</string>
+    <string name="custom_playlist_add">Playliste hinzufügen</string>
+    <string name="custom_playlist_edit">Bearbeiten</string>
+    <string name="custom_playlist_remove">Löschen</string>
+    <string name="custom_playlist_enable">Aktivieren</string>
+    <string name="custom_playlist_disable">Deaktivieren</string>
+    <string name="custom_playlist_reload">Neu laden</string>
+    <string name="custom_playlist_name">Name</string>
+    <string name="custom_playlist_name_hint">Freier Name für die Playliste</string>
+    <string name="custom_playlist_url">URL</string>
+    <string name="custom_playlist_url_hint">https://example.com/playlist.m3u</string>
+    <string name="custom_playlist_file">Lokale Datei</string>
+    <string name="custom_playlist_file_hint">M3U-Datei auswählen</string>
+    <string name="custom_playlist_epg_url">EPG-URL (XMLTV)</string>
+    <string name="custom_playlist_epg_url_hint">Optional: https://example.com/epg.xmltv</string>
+    <string name="custom_playlist_reload_interval">Aktualisierungsintervall</string>
+    <string name="custom_playlist_reload_interval_never">Nie</string>
+    <string name="custom_playlist_reload_interval_hourly">Stündlich</string>
+    <string name="custom_playlist_reload_interval_daily">Täglich</string>
+    <string name="custom_playlist_reload_interval_weekly">Wöchentlich</string>
+    <string name="custom_playlist_active">Aktiv</string>
+    <string name="custom_playlist_inactive">Inaktiv</string>
+    <string name="custom_playlist_entries">Einträge</string>
+    <string name="custom_playlist_last_updated">Zuletzt aktualisiert</string>
+    <string name="custom_playlist_never_updated">Noch nie aktualisiert</string>
+    <string name="custom_playlist_add_title">Playliste hinzufügen</string>
+    <string name="custom_playlist_edit_title">Playliste bearbeiten</string>
+    <string name="custom_playlist_save">Speichern</string>
+    <string name="custom_playlist_cancel">Abbrechen</string>
+    <string name="custom_playlist_delete_confirm">Playliste wirklich löschen?</string>
+    <string name="custom_playlist_delete_confirm_detail">Diese Aktion kann nicht rückgängig gemacht werden.</string>
+    <string name="custom_playlist_error_invalid_url">Ungültige URL.</string>
+    <string name="custom_playlist_error_invalid_file">Ungültige Datei. Bitte wählen Sie eine M3U-Datei.</string>
+    <string name="custom_playlist_error_parse">Fehler beim Parsen der Playliste.</string>
+    <string name="custom_playlist_error_network">Netzwerkfehler beim Laden der Playliste.</string>
+    <string name="custom_playlist_error_empty">Die Playliste enthält keine gültigen Sender.</string>
+    <string name="custom_playlist_select_file">M3U-Datei auswählen</string>
+
+    <!-- Channel Reorder Mode -->
+    <string name="reorder_mode_title">Sender sortieren</string>
+    <string name="reorder_mode_instruction">OK: Auswählen / ablegen. Hoch/Runter: Verschieben.</string>
+    <string name="reorder_mode_selected">Ausgewählt</string>
+    <string name="reorder_mode_moved">Verschoben</string>
+    <string name="reorder_mode_saved">Reihenfolge gespeichert</string>
+
+    <!-- Provider Badges -->
+    <string name="provider_ard">ARD</string>
+    <string name="provider_zdf">ZDF</string>
+    <string name="provider_pluto_tv">Pluto TV</string>
+    <string name="provider_joyn">Joyn</string>
+    <string name="provider_zattoo">Zattoo</string>
+    <string name="provider_xiaomi_tv_plus">Xiaomi TV+</string>
+    <string name="provider_m3u">M3U</string>
+    <string name="provider_custom">Eigene Playliste</string>
+    <string name="provider_unknown">Unbekannt</string>
+
+    <!-- Program Progress Bar -->
+    <string name="progress_bar_live">Live</string>
+    <string name="progress_bar_ended">Beendet</string>
+    <string name="progress_bar_upcoming">Bald</string>
+
+    <!-- Channel Logo -->
+    <string name="channel_logo_content_description">Senderlogo von %1$s</string>
+    <string name="channel_logo_placeholder">Kein Logo verfügbar</string>
+
+    <!-- Navigation / Routes -->
+    <string name="route_livetv">Live-TV</string>
+    <string name="route_channel_list">Senderliste</string>
+    <string name="route_channel_grid">Senderraster</string>
+    <string name="route_epg">Programmzeitschrift</string>
+    <string name="route_provider_login">Anmeldung</string>
+    <string name="route_custom_playlist">Eigene Playlisten</string>
+    <string name="route_custom_playlist_editor">Playliste bearbeiten</string>
+    <string name="route_channel_reorder">Sender sortieren</string>
+
+    <!-- General -->
+    <string name="general_ok">OK</string>
+    <string name="general_cancel">Abbrechen</string>
+    <string name="general_back">Zurück</string>
+    <string name="general_save">Speichern</string>
+    <string name="general_delete">Löschen</string>
+    <string name="general_edit">Bearbeiten</string>
+    <string name="general_add">Hinzufügen</string>
+    <string name="general_loading">Laden…</string>
+    <string name="general_error">Fehler</string>
+    <string name="general_retry">Erneut versuchen</string>
+    <string name="general_close">Schließen</string>
+    <string name="general_available">Verfügbar</string>
+    <string name="general_unavailable">Nicht verfügbar</string>
+    <string name="general_on">Ein</string>
+    <string name="general_off">Aus</string>
+    <string name="general_yes">Ja</string>
+    <string name="general_no">Nein</string>
+
+    <!-- Zattoo specific -->
+    <string name="zattoo_tv_limit_title">TV-Nutzungslimit</string>
+    <string name="zattoo_tv_limit_message">Auf großen Bildschirmen sind monatlich 30 Stunden inklusive. Verbleibende Zeit: %1$s Stunden.</string>
+    <string name="zattoo_tv_limit_reached">Das monatliche Limit von 30 Stunden für TV-Geräte ist erreicht.</string>
+    <string name="zattoo_tv_limit_mobile_hint">Auf Handy und Tablet ist die Nutzung unbegrenzt.</string>
+
+    <!-- Joyn specific -->
+    <string name="joyn_widevine_title">Widevine DRM</string>
+    <string name="joyn_widevine_message">Dieser Sender benötigt Widevine DRM und wird im internen Player wiedergegeben.</string>
+
+    <!-- EPG sync -->
+    <string name="epg_sync_title">EPG-Aktualisierung</string>
+    <string name="epg_sync_running">Programmzeitschrift wird aktualisiert…</string>
+    <string name="epg_sync_done">Programmzeitschrift aktualisiert</string>
+    <string name="epg_sync_error">Fehler bei der EPG-Aktualisierung</string>
+
+    <!-- Channel sync -->
+    <string name="channel_sync_title">Senderaktualisierung</string>
+    <string name="channel_sync_running">Senderlisten werden aktualisiert…</string>
+    <string name="channel_sync_done">Senderlisten aktualisiert</string>
+    <string name="channel_sync_error">Fehler bei der Senderaktualisierung</string>
+</resources>

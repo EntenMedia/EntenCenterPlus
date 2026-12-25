@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allgemeine Player-Bedienung -->
+    <string name="player_play">Wiedergabe starten</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_stop">Stop</string>
+    <string name="player_rewind">Zurückspringen</string>
+    <string name="player_forward">Vorspulen</string>
+    <string name="player_seek">Position suchen</string>
+    <string name="player_position">Position</string>
+    <string name="player_duration">Dauer</string>
+    <string name="player_remaining_time">Verbleibende Zeit</string>
+    <string name="player_live">Live</string>
+    <string name="player_buffering">Pufferung…</string>
+    <string name="player_loading">Wird geladen…</string>
+    <string name="player_error">Wiedergabefehler</string>
+    <string name="player_error_retry">Wiederholen</string>
+    <string name="player_no_source">Keine verfügbare Quelle</string>
+    <string name="player_drm_required">DRM erforderlich</string>
+    <string name="player_drm_error">DRM-Lizenz konnte nicht abgerufen werden</string>
+    <string name="player_ended">Wiedergabe beendet</string>
+
+    <!-- Wiedergabestatus -->
+    <string name="player_state_playing">Wird abgespielt</string>
+    <string name="player_state_paused">Pausiert</string>
+    <string name="player_state_stopped">Gestoppt</string>
+    <string name="player_state_buffering">Pufferung</string>
+    <string name="player_state_ended">Beendet</string>
+
+    <!-- Spuren und Untertitel -->
+    <string name="player_audio_track">Tonspur</string>
+    <string name="player_subtitle_track">Untertitel</string>
+    <string name="player_audio_none">Keine Tonspur</string>
+    <string name="player_subtitle_none">Ohne Untertitel</string>
+    <string name="player_subtitle_off">Aus</string>
+    <string name="player_subtitle_on">Ein</string>
+    <string name="player_subtitle_online">Online</string>
+    <string name="player_subtitle_local">Lokal</string>
+    <string name="player_audio_default">Standardspur</string>
+    <string name="player_subtitle_default">Standardspur</string>
+    <string name="player_audio_language">Sprache</string>
+    <string name="player_audio_codec">Codec</string>
+    <string name="player_subtitle_format">Format</string>
+    <string name="player_subtitle_srt">SRT</string>
+    <string name="player_subtitle_vtt">WebVTT</string>
+    <string name="player_subtitle_delay">Untertitelverzögerung</string>
+    <string name="player_subtitle_sync">Synchronisation</string>
+    <string name="player_subtitle_encoding">Zeichencodierung</string>
+
+    <!-- Geschwindigkeit und Kapitel -->
+    <string name="player_playback_speed">Wiedergabegeschwindigkeit</string>
+    <string name="player_speed_label">%1$s-fach</string>
+    <string name="player_chapter">Kapitel</string>
+    <string name="player_chapter_list">Kapitelliste</string>
+    <string name="player_bookmark">Lesezeichen</string>
+    <string name="player_bookmark_added">Lesezeichen hinzugefügt</string>
+    <string name="player_bookmark_removed">Lesezeichen entfernt</string>
+    <string name="player_skip_intro">Intro überspringen</string>
+    <string name="player_next_episode">Nächste Folge</string>
+
+    <!-- Timer und Screenshot -->
+    <string name="player_sleep_timer">Einschlaf-Timer</string>
+    <string name="player_sleep_timer_off">Aus</string>
+    <string name="player_sleep_timer_minutes">%1$d Minuten</string>
+    <string name="player_screenshot">Screenshot</string>
+    <string name="player_screenshot_saved">Screenshot gespeichert</string>
+    <string name="player_screenshot_error">Screenshot konnte nicht gespeichert werden</string>
+    <string name="player_rotate">Drehen</string>
+    <string name="player_rotation_90">90 Grad</string>
+    <string name="player_rotation_180">180 Grad</string>
+    <string name="player_rotation_270">270 Grad</string>
+    <string name="player_pip">Bild-in-Bild</string>
+    <string name="player_fullscreen">Vollbild</string>
+    <string name="player_exit_fullscreen">Vollbild beenden</string>
+
+    <!-- Equalizer und Audio-Effekte -->
+    <string name="audio_equalizer">Equalizer</string>
+    <string name="audio_equalizer_7band">7-Band-Equalizer</string>
+    <string name="audio_equalizer_band">Band %1$d</string>
+    <string name="audio_equalizer_gain">Gain</string>
+    <string name="audio_preset">Voreinstellung</string>
+    <string name="audio_preset_normal">Normal</string>
+    <string name="audio_preset_bass">Bass</string>
+    <string name="audio_preset_treble">Höhen</string>
+    <string name="audio_preset_vocal">Sprache</string>
+    <string name="audio_replaygain">ReplayGain</string>
+    <string name="audio_replaygain_none">Aus</string>
+    <string name="audio_replaygain_track">Titel</string>
+    <string name="audio_replaygain_album">Album</string>
+    <string name="audio_crossfade">Crossfade</string>
+    <string name="audio_crossfade_seconds">%1$s Sekunden</string>
+    <string name="audio_lyrics">Songtext</string>
+    <string name="audio_lyrics_not_available">Kein Songtext verfügbar</string>
+</resources>
