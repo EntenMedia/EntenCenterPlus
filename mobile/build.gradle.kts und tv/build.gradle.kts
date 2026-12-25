@@ -1,4 +1,3 @@
-// File: mobile/build.gradle.kts
 plugins {
     id("com.android.application") version "8.5.0"
     id("org.jetbrains.kotlin.android") version "2.0.20"
@@ -88,7 +87,6 @@ dependencies {
     implementation("io.coil-kt:coil-compose:2.6.0")
 }
 
-// File: tv/build.gradle.kts
 plugins {
     id("com.android.application") version "8.5.0"
     id("org.jetbrains.kotlin.android") version "2.0.20"
