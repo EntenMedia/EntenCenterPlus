@@ -1,4 +1,6 @@
-mobile/build.gradle.kts
+// ============================================
+// mobile/build.gradle.kts
+// ============================================
 val agpVersion = "8.5.0"
 val kotlinVersion = "2.0.20"
 val hiltVersion = "2.51.1"
@@ -103,7 +105,9 @@ dependencies {
     implementation("io.coil-kt:coil-compose:$coil")
 }
 
-tv/build.gradle.kts
+// ============================================
+// tv/build.gradle.kts
+// ============================================
 val agpVersion = "8.5.0"
 val kotlinVersion = "2.0.20"
 val hiltVersion = "2.51.1"
